@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "AI Cyberbullying Guardian"
+message: "If you use this software in your research or project, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: "Md. Abu Sufian"
+    family-names: "Tonmoy"
+  - given-names: "Shariful Islam"
+    family-names: "Likhon"
+  - given-names: "Nafees"
+    family-names: "Shahriar"
+repository-code: "https://github.com/Naafiu28/AI-Project"
+url: "https://naafiu28.github.io/AI-Project/"
+license: MIT
+version: "3.0.0"
+date-released: "2026-12-27"
+keywords:
+  - cyberbullying-detection
+  - natural-language-processing
+  - machine-learning
+  - sentiment-analysis
+  - ensemble-learning
+  - scikit-learn
