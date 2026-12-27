@@ -1,0 +1,224 @@
+{
+  "version": "3.0.0",
+  "dataset": {
+    "total_unique_tweets": 46017,
+    "binary_balanced_size": 15874,
+    "binary_train_size": 12699,
+    "binary_test_size": 3175,
+    "multiclass_train_size": 36813,
+    "multiclass_test_size": 9204,
+    "class_counts": {
+      "religion": 7995,
+      "age": 7992,
+      "ethnicity": 7952,
+      "not_cyberbullying": 7937,
+      "gender": 7898,
+      "other_cyberbullying": 6243
+    }
+  },
+  "feature_engineering": {
+    "binary_tfidf_max_features": 12000,
+    "multiclass_tfidf_max_features": 15000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "behavioral_features": [
+      "length",
+      "word_count",
+      "avg_word_length",
+      "exclamation_count",
+      "question_count",
+      "caps_ratio",
+      "mention_count",
+      "hashtag_count",
+      "has_url",
+      "repeated_char_count",
+      "sentiment_pos",
+      "sentiment_neg",
+      "sentiment_neu",
+      "sentiment_compound",
+      "offensive_word_count"
+    ]
+  },
+  "binary": {
+    "accuracy": 0.8497637795275591,
+    "weighted_f1": 0.8492491853185978,
+    "individual_accuracies": {
+      "Linear SVM (Calibrated)": 0.8459842519685039,
+      "Logistic Regression": 0.8475590551181102,
+      "Random Forest": 0.8374803149606299,
+      "Multinomial Naive Bayes": 0.8110236220472441
+    },
+    "cv_folds": 5,
+    "cv_scores": [
+      0.8381889763779528,
+      0.8488188976377953,
+      0.8401574803149606,
+      0.8472440944881889,
+      0.8452146514375738
+    ],
+    "cv_mean": 0.8439248200512942,
+    "cv_std": 0.00409208979738021,
+    "labels": [
+      "Not Cyberbullying",
+      "Cyberbullying"
+    ],
+    "confusion_matrix": [
+      [
+        1442,
+        146
+      ],
+      [
+        331,
+        1256
+      ]
+    ],
+    "classification_report": {
+      "Not Cyberbullying": {
+        "precision": 0.8133107727016357,
+        "recall": 0.9080604534005038,
+        "f1-score": 0.8580779529901815,
+        "support": 1588.0
+      },
+      "Cyberbullying": {
+        "precision": 0.8958630527817404,
+        "recall": 0.7914303717706365,
+        "f1-score": 0.8404148544663768,
+        "support": 1587.0
+      },
+      "accuracy": 0.8497637795275591,
+      "macro avg": {
+        "precision": 0.8545869127416881,
+        "recall": 0.8497454125855701,
+        "f1-score": 0.8492464037282792,
+        "support": 3175.0
+      },
+      "weighted avg": {
+        "precision": 0.8545739123826204,
+        "recall": 0.8497637795275591,
+        "f1-score": 0.8492491853185978,
+        "support": 3175.0
+      }
+    }
+  },
+  "multiclass": {
+    "accuracy": 0.8484354628422425,
+    "weighted_f1": 0.8495781395493963,
+    "individual_accuracies": {
+      "Linear SVM (Calibrated)": 0.8461538461538461,
+      "Logistic Regression": 0.8463711429813124,
+      "Random Forest": 0.8105171664493699,
+      "Multinomial Naive Bayes": 0.7972620599739244
+    },
+    "labels": [
+      "age",
+      "ethnicity",
+      "gender",
+      "not_cyberbullying",
+      "other_cyberbullying",
+      "religion"
+    ],
+    "confusion_matrix": [
+      [
+        1574,
+        3,
+        1,
+        15,
+        4,
+        2
+      ],
+      [
+        2,
+        1549,
+        6,
+        13,
+        20,
+        0
+      ],
+      [
+        6,
+        4,
+        1344,
+        138,
+        78,
+        10
+      ],
+      [
+        37,
+        11,
+        50,
+        1087,
+        360,
+        42
+      ],
+      [
+        15,
+        11,
+        54,
+        427,
+        731,
+        11
+      ],
+      [
+        2,
+        0,
+        2,
+        58,
+        13,
+        1524
+      ]
+    ],
+    "classification_report": {
+      "age": {
+        "precision": 0.9621026894865525,
+        "recall": 0.9843652282676673,
+        "f1-score": 0.9731066460587326,
+        "support": 1599.0
+      },
+      "ethnicity": {
+        "precision": 0.9816223067173637,
+        "recall": 0.9742138364779874,
+        "f1-score": 0.9779040404040404,
+        "support": 1590.0
+      },
+      "gender": {
+        "precision": 0.9224433768016472,
+        "recall": 0.850632911392405,
+        "f1-score": 0.8850839644385907,
+        "support": 1580.0
+      },
+      "not_cyberbullying": {
+        "precision": 0.6254315304948216,
+        "recall": 0.684940138626339,
+        "f1-score": 0.6538345864661654,
+        "support": 1587.0
+      },
+      "other_cyberbullying": {
+        "precision": 0.6061359867330016,
+        "recall": 0.5852682145716573,
+        "f1-score": 0.5955193482688391,
+        "support": 1249.0
+      },
+      "religion": {
+        "precision": 0.9590937696664569,
+        "recall": 0.9530956848030019,
+        "f1-score": 0.9560853199498118,
+        "support": 1599.0
+      },
+      "accuracy": 0.8484354628422425,
+      "macro avg": {
+        "precision": 0.8428049433166406,
+        "recall": 0.8387526690231764,
+        "f1-score": 0.8402556509310299,
+        "support": 9204.0
+      },
+      "weighted avg": {
+        "precision": 0.8517880082070486,
+        "recall": 0.8484354628422425,
+        "f1-score": 0.8495781395493963,
+        "support": 9204.0
+      }
+    }
+  }
+}
