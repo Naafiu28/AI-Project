@@ -1,0 +1,60 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in AI Cyberbullying Guardian
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please share the details below so we can reproduce and fix it quickly.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong?
+      placeholder: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Steps or command to reproduce the issue.
+      placeholder: |
+        1. Run `python cli.py "..."` or launch `python cyberbullying_detection.py`
+        2. ...
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error Logs / Output
+      description: Paste any traceback or console output.
+      render: shell
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Desktop GUI (cyberbullying_detection.py)
+        - CLI (cli.py)
+        - Training Pipeline (train.py / src/model.py)
+        - Preprocessing (src/preprocessing.py)
+        - Documentation / GitHub Pages
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS and Python version (e.g., Windows 11, Python 3.14).
+      placeholder: "Windows 11, Python 3.14, scikit-learn 1.10"
