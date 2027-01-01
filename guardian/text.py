@@ -42,6 +42,13 @@ WHO = {"i": "me", "me": "me", "my": "me", "myself": "me", "we": "me", "our": "me
        "yourself": "you", "he": "they", "she": "they", "they": "they", "him": "they", "her": "they", "them": "they", "his": "they", "their": "they",
        "it": "it", "this": "it", "that": "it"}
 NOT = {"not", "never", "no", "nobody", "without", "nor", "neither"}
+# Small words say nothing alone. They only count together with their neighbours.
+SMALL = set("""a an the and or but if so as at by for from in into of on off to up out over with about after before again then than there here when
+    where why how what which who whom this that these those it its i me my myself we us our you your yours yourself he him his she her hers they
+    them their is am are was were be been being do does did have has had can could will would shall should may might must just also too very all
+    any some more most such only own same other each both few lot one two im ill get got go going went say says said know think see look make
+    made want like now today really even still back way much many because while through lol haha yes yeah ok okay rt via amp
+    not never no nor""".split())
 LOOKALIKE = str.maketrans({"0": "o", "1": "i", "3": "e", "4": "a", "5": "s", "7": "t", "@": "a", "$": "s", "!": "i", "*": "", "’": "'", "‘": "'", "`": "'"})
 
 URL = re.compile(r"(?:https?://|www\.)\S+")
@@ -105,7 +112,7 @@ def features(text: str) -> tuple[dict[int, float], dict[int, list[int]], list[di
     for i, word in enumerate(words):
         mark = "not " if word["denied"] else ""
         topic = plain[i].startswith("<")
-        if not topic:
+        if not topic and plain[i] not in SMALL:
             add(f"w:{mark}{plain[i]}", [i])
             if word["who"]:
                 add(f"t:{word['who']}>{mark}{plain[i]}", [i])
@@ -141,3 +148,14 @@ def about_features(text: str) -> dict[int, float]:
     names = {f"a:{w['word']}" for w in words_of(text)} | {f"a:<{TOPIC_OF[w['word']]}>" for w in words_of(text) if w["word"] in TOPIC_OF}
     indexes = {fnv(name) & (ABOUT_SIZE - 1) for name in names}
     return {index: 1 / math.sqrt(len(indexes)) for index in indexes}
+
+
+# Which words the model has met ------------------------------------------------------
+
+MET_BITS = 1 << 18
+
+
+def met_bits(word: str) -> list[int]:
+    """Four places in a table of bits. If all four are set, the word was (almost certainly)
+    in the training data. The table can't be turned back into a list of words."""
+    return [fnv(f"{i}:{word}") & (MET_BITS - 1) for i in range(4)]

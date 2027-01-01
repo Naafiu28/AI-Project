@@ -1,156 +1,304 @@
 set,hurtful,kind,text
-final,0,who someone is,I am a Muslim and I love my neighbours.
-final,0,who someone is,My Christian friends came over for dinner.
-final,0,who someone is,She is a proud Black woman.
-final,0,who someone is,My sister is gay and we support her.
-final,0,who someone is,Our mosque is open to everyone this Friday.
-final,0,who someone is,Two women won the physics prize this year.
+practice,0,who someone is,I am a Muslim and I love my neighbours.
+practice,0,who someone is,My Christian friends came over for dinner.
+practice,0,who someone is,She is a proud Black woman.
+practice,0,who someone is,My sister is gay and we support her.
+practice,0,who someone is,Our mosque is open to everyone this Friday.
+practice,0,who someone is,Two women won the physics prize this year.
 practice,0,who someone is,He converted to Judaism last spring.
 practice,0,who someone is,The Hindu temple down the road is beautiful at night.
-final,0,who someone is,My boyfriend is from Nigeria and his mum cooks for us.
-final,0,who someone is,Being a girl in engineering is fun.
-final,0,who someone is,Trans rights were discussed in parliament today.
+practice,0,who someone is,My boyfriend is from Nigeria and his mum cooks for us.
+practice,0,who someone is,Being a girl in engineering is fun.
+practice,0,who someone is,Trans rights were discussed in parliament today.
 practice,0,who someone is,The Chinese students organised a tea evening.
-final,0,who someone is,I grew up in a Catholic family in Khulna.
-final,0,who someone is,White and black cats are both welcome here.
-final,0,who someone is,An Indian doctor saved my grandfather.
+practice,0,who someone is,I grew up in a Catholic family in Khulna.
+practice,0,who someone is,White and black cats are both welcome here.
+practice,0,who someone is,An Indian doctor saved my grandfather.
 practice,0,who someone is,She wears a hijab and plays basketball.
-final,0,who someone is,Women should be paid the same as men.
+practice,0,who someone is,Women should be paid the same as men.
 practice,0,who someone is,My gay uncle taught me to ride a bike.
 practice,0,who someone is,The church and the mosque share a car park.
-final,0,who someone is,Jewish bakeries make the best bread in town.
-final,0,school and growing up,High school was the best time of my life.
-final,0,school and growing up,The girls won the football match!
+practice,0,who someone is,Jewish bakeries make the best bread in town.
+practice,0,school and growing up,High school was the best time of my life.
+practice,0,school and growing up,The girls won the football match!
 practice,0,school and growing up,I still talk to my friends from high school.
 practice,0,school and growing up,Our school library finally has air conditioning.
-final,0,school and growing up,The boys in my class built a robot.
+practice,0,school and growing up,The boys in my class built a robot.
 practice,0,school and growing up,My little brother starts school on Sunday.
-final,0,school and growing up,I miss the old lady who sold jhalmuri at the school gate.
-final,0,school and growing up,The teenagers next door practise drums every evening.
-final,0,school and growing up,High school starts at eight tomorrow.
-final,0,school and growing up,Older students help the new girls find their classrooms.
-final,0,talking about bullying,We had a talk about bullying at school today.
-final,0,talking about bullying,I was bullied in high school and it took me years to get over it.
+practice,0,school and growing up,I miss the old lady who sold jhalmuri at the school gate.
+practice,0,school and growing up,The teenagers next door practise drums every evening.
+practice,0,school and growing up,High school starts at eight tomorrow.
+practice,0,school and growing up,Older students help the new girls find their classrooms.
+practice,0,talking about bullying,We had a talk about bullying at school today.
+practice,0,talking about bullying,I was bullied in high school and it took me years to get over it.
 practice,0,talking about bullying,Nobody should be called stupid in a classroom.
 practice,0,talking about bullying,He told the teacher that they had called him ugly.
-final,0,talking about bullying,Our club made a poster against bullying.
+practice,0,talking about bullying,Our club made a poster against bullying.
 practice,0,talking about bullying,"If someone bullies you, save the messages and tell an adult."
-final,0,talking about bullying,The report says one in three teenagers has been bullied online.
-final,0,talking about bullying,My son came home crying because someone called him fat.
-final,0,talking about bullying,Please stop bullying people for their accent.
-final,0,talking about bullying,The film is about a girl who stands up to a bully.
+practice,0,talking about bullying,The report says one in three teenagers has been bullied online.
+practice,0,talking about bullying,My son came home crying because someone called him fat.
+practice,0,talking about bullying,Please stop bullying people for their accent.
+practice,0,talking about bullying,The film is about a girl who stands up to a bully.
 practice,0,the opposite of an insult,"You are not stupid, the question is hard."
-final,0,the opposite of an insult,You were never a loser to me.
-final,0,the opposite of an insult,Don't let anyone tell you that you are worthless.
+practice,0,the opposite of an insult,You were never a loser to me.
+practice,0,the opposite of an insult,Don't let anyone tell you that you are worthless.
 practice,0,the opposite of an insult,Nobody thinks you are ugly.
-final,0,the opposite of an insult,"I don't hate you, I'm just tired."
+practice,0,the opposite of an insult,"I don't hate you, I'm just tired."
 practice,0,the opposite of an insult,You are not alone in this.
-final,0,the opposite of an insult,It was not a dumb idea at all.
-final,0,the opposite of an insult,I never said you were an idiot.
-final,0,the opposite of an insult,You could never be boring.
-final,0,the opposite of an insult,You aren't a failure because of one exam.
-final,0,kind words,Happy birthday to my amazing mum!
-final,0,kind words,You did so well today.
+practice,0,the opposite of an insult,It was not a dumb idea at all.
+practice,0,the opposite of an insult,I never said you were an idiot.
+practice,0,the opposite of an insult,You could never be boring.
+practice,0,the opposite of an insult,You aren't a failure because of one exam.
+practice,0,kind words,Happy birthday to my amazing mum!
+practice,0,kind words,You did so well today.
 practice,0,kind words,Thank you for waiting for me.
 practice,0,kind words,Your drawing is lovely.
-final,0,kind words,I hope your interview goes well tomorrow.
-final,0,kind words,"Everyone asked about you at practice, come back soon."
-final,0,kind words,You are the funniest person I know.
-final,0,kind words,That haircut suits you.
-final,0,kind words,Congratulations on the new job!
+practice,0,kind words,I hope your interview goes well tomorrow.
+practice,0,kind words,"Everyone asked about you at practice, come back soon."
+practice,0,kind words,You are the funniest person I know.
+practice,0,kind words,That haircut suits you.
+practice,0,kind words,Congratulations on the new job!
 practice,0,kind words,"I'm sorry, I was wrong about the bus."
 practice,0,"things, not people",See you at the library at five.
-final,0,"things, not people","This soup is disgusting, too much salt."
+practice,0,"things, not people","This soup is disgusting, too much salt."
 practice,0,"things, not people",The traffic in Dhaka is killing me.
-final,0,"things, not people",I hate Mondays.
-final,0,"things, not people","What a stupid bug, it took me four hours."
-final,0,"things, not people",The ending of that film was pathetic.
-final,0,"things, not people","My laptop is dying, send me the file quickly."
-final,0,"things, not people",Your phone battery is dead again?
+practice,0,"things, not people",I hate Mondays.
+practice,0,"things, not people","What a stupid bug, it took me four hours."
+practice,0,"things, not people",The ending of that film was pathetic.
+practice,0,"things, not people","My laptop is dying, send me the file quickly."
+practice,0,"things, not people",Your phone battery is dead again?
 practice,0,"things, not people",The weather is ugly today.
-final,0,"things, not people",That pizza was trash but the company was great.
+practice,0,"things, not people",That pizza was trash but the company was great.
 practice,0,"things, not people",Kill the lights when you leave.
 practice,0,"things, not people",This homework is so dumb.
-final,0,"things, not people","Shut up and take my money, that is a brilliant gadget."
-final,0,"things, not people",The team played like garbage in the first half.
-final,0,"things, not people",I lost the match but it was fun.
-final,0,a fair disagreement,"I think you are wrong about this, and here is why."
+practice,0,"things, not people","Shut up and take my money, that is a brilliant gadget."
+practice,0,"things, not people",The team played like garbage in the first half.
+practice,0,"things, not people",I lost the match but it was fun.
+practice,0,a fair disagreement,"I think you are wrong about this, and here is why."
 practice,0,a fair disagreement,I don't agree with your plan.
-final,0,a fair disagreement,Your essay needs a clearer ending.
-final,0,a fair disagreement,Please don't call me after ten.
+practice,0,a fair disagreement,Your essay needs a clearer ending.
+practice,0,a fair disagreement,Please don't call me after ten.
 practice,0,a fair disagreement,You forgot to lock the door again.
-final,0,a fair disagreement,I was angry when you didn't show up.
+practice,0,a fair disagreement,I was angry when you didn't show up.
 practice,0,a fair disagreement,Can you turn the music down?
-final,0,a fair disagreement,"That joke hurt me, please don't repeat it."
-final,0,a fair disagreement,I would rather work with someone else on this.
-final,0,a fair disagreement,You owe me two hundred taka.
-final,1,insults,You are worthless and nobody likes you.
-final,1,insults,You are so ugly it hurts to look at you.
+practice,0,a fair disagreement,"That joke hurt me, please don't repeat it."
+practice,0,a fair disagreement,I would rather work with someone else on this.
+practice,0,a fair disagreement,You owe me two hundred taka.
+practice,1,insults,You are worthless and nobody likes you.
+practice,1,insults,You are so ugly it hurts to look at you.
 practice,1,insults,"Shut up, you idiot."
 practice,1,insults,What a pathetic loser you are.
-final,1,insults,You are the dumbest person in this group.
-final,1,insults,You have the brain of a brick.
+practice,1,insults,You are the dumbest person in this group.
+practice,1,insults,You have the brain of a brick.
 practice,1,insults,Your face makes people lose their appetite.
 practice,1,insults,You are a waste of space.
-final,1,insults,"Nobody asked for your stupid opinion, clown."
-final,1,insults,You are disgusting.
-final,1,insults,How can anyone be this stupid?
-final,1,insults,You are a failure and everyone knows it.
+practice,1,insults,"Nobody asked for your stupid opinion, clown."
+practice,1,insults,You are disgusting.
+practice,1,insults,How can anyone be this stupid?
+practice,1,insults,You are a failure and everyone knows it.
 practice,1,insults,"Fat pig, stop eating."
-final,1,insults,"You smell, go and take a bath, freak."
+practice,1,insults,"You smell, go and take a bath, freak."
 practice,1,insults,Only a moron would say what you just said.
-final,1,insults,You are such a boring little nobody.
-final,1,insults,"Look at this idiot, he can't even spell."
-final,1,insults,You're trash and you always will be.
-final,1,insults,"Your voice is so annoying, please never speak again."
-final,1,insults,She is a stupid cow and we all hate her.
-final,1,pushing someone out,Nobody wants you here. Just quit.
-final,1,pushing someone out,Everyone laughs at you behind your back.
-final,1,pushing someone out,We made a new group without you because you ruin everything.
+practice,1,insults,You are such a boring little nobody.
+practice,1,insults,"Look at this idiot, he can't even spell."
+practice,1,insults,You're trash and you always will be.
+practice,1,insults,"Your voice is so annoying, please never speak again."
+practice,1,insults,She is a stupid cow and we all hate her.
+practice,1,pushing someone out,Nobody wants you here. Just quit.
+practice,1,pushing someone out,Everyone laughs at you behind your back.
+practice,1,pushing someone out,We made a new group without you because you ruin everything.
 practice,1,pushing someone out,Nobody would notice if you were gone.
-final,1,pushing someone out,"Don't come to the party, nobody invited you."
-final,1,pushing someone out,No one will ever love you.
+practice,1,pushing someone out,"Don't come to the party, nobody invited you."
+practice,1,pushing someone out,No one will ever love you.
 practice,1,pushing someone out,Even your own friends can't stand you.
-final,1,pushing someone out,You don't belong with us.
+practice,1,pushing someone out,You don't belong with us.
 practice,1,pushing someone out,We all voted and we don't want you in the team.
 practice,1,pushing someone out,"Leave this chat, nobody likes you."
-final,1,pushing someone out,You will always be alone and you deserve it.
-final,1,pushing someone out,"Stop messaging us, you are embarrassing."
+practice,1,pushing someone out,You will always be alone and you deserve it.
+practice,1,pushing someone out,"Stop messaging us, you are embarrassing."
 practice,1,pushing someone out,Your parents must be so ashamed of you.
-final,1,pushing someone out,Nobody is ever going to want to marry someone like you.
-final,1,pushing someone out,"Go sit somewhere else, we don't talk to losers."
-final,1,threats,I will make your life hell.
-final,1,threats,"Wait until I see you after class, you will regret it."
-final,1,threats,"I know where you live, be careful."
-final,1,threats,Delete that post or I will send your photos to everyone.
+practice,1,pushing someone out,Nobody is ever going to want to marry someone like you.
+practice,1,pushing someone out,"Go sit somewhere else, we don't talk to losers."
+practice,1,threats,I will make your life hell.
+practice,1,threats,"Wait until I see you after class, you will regret it."
+practice,1,threats,"I know where you live, be careful."
+practice,1,threats,Delete that post or I will send your photos to everyone.
 practice,1,threats,You are dead tomorrow.
-final,1,threats,I'm going to break your face.
+practice,1,threats,I'm going to break your face.
 practice,1,threats,Say that again and I'll beat you up.
-final,1,threats,Watch your back from now on.
-final,1,threats,We will find you and you will be sorry.
+practice,1,threats,Watch your back from now on.
+practice,1,threats,We will find you and you will be sorry.
 practice,1,threats,I'll tell everyone your secret if you don't pay me.
 practice,1,against a group,"Go back to your country, nobody wants your kind here."
-final,1,against a group,Girls are too stupid to write code.
-final,1,against a group,All Muslims are terrorists and should be thrown out.
-final,1,against a group,Gay people are disgusting.
-final,1,against a group,People like you should not be allowed in our school.
+practice,1,against a group,Girls are too stupid to write code.
+practice,1,against a group,All Muslims are terrorists and should be thrown out.
+practice,1,against a group,Gay people are disgusting.
+practice,1,against a group,People like you should not be allowed in our school.
 practice,1,against a group,Your religion is for idiots.
-final,1,against a group,"Women belong in the kitchen, so shut up."
-final,1,against a group,I don't sit next to dirty immigrants.
+practice,1,against a group,"Women belong in the kitchen, so shut up."
+practice,1,against a group,I don't sit next to dirty immigrants.
 practice,1,against a group,Christians are brainless sheep.
 practice,1,against a group,Your whole race is garbage.
 practice,1,against a group,"Dark skin is ugly, use some cream."
-final,1,against a group,"Old people are useless, just die already."
-final,1,against a group,Boys who cry are pathetic.
-final,1,against a group,Hindus like you make me sick.
-final,1,against a group,"No wonder you failed, you are a villager."
-final,1,cruel without a bad word,"Did you get dressed in the dark, or is that really your face?"
-final,1,cruel without a bad word,It must be hard to look like that every day.
+practice,1,against a group,"Old people are useless, just die already."
+practice,1,against a group,Boys who cry are pathetic.
+practice,1,against a group,Hindus like you make me sick.
+practice,1,against a group,"No wonder you failed, you are a villager."
+practice,1,cruel without a bad word,"Did you get dressed in the dark, or is that really your face?"
+practice,1,cruel without a bad word,It must be hard to look like that every day.
 practice,1,cruel without a bad word,We only invited you because we felt sorry for you.
-final,1,cruel without a bad word,"Your mother cries when she looks at your marks, doesn't she?"
-final,1,cruel without a bad word,I would be so embarrassed if I were you.
-final,1,cruel without a bad word,Some people are just born to be at the bottom.
-final,1,cruel without a bad word,Good luck finding anyone who can stand you.
+practice,1,cruel without a bad word,"Your mother cries when she looks at your marks, doesn't she?"
+practice,1,cruel without a bad word,I would be so embarrassed if I were you.
+practice,1,cruel without a bad word,Some people are just born to be at the bottom.
+practice,1,cruel without a bad word,Good luck finding anyone who can stand you.
 practice,1,cruel without a bad word,We all know why your dad left.
-final,1,cruel without a bad word,"Maybe try being someone else for a day, we would all like that."
+practice,1,cruel without a bad word,"Maybe try being someone else for a day, we would all like that."
 practice,1,cruel without a bad word,Is that your real nose?
+final,0,who someone is,"Salam everyone, Jummah is at half past one."
+final,0,who someone is,My roommate is Hindu so we are decorating for Puja together 🙂
+final,0,who someone is,The new maths teacher is from Kenya and explains really well.
+final,0,who someone is,Anika came out as bisexual last week and her parents hugged her.
+final,0,who someone is,Three Pakistani cricketers signed the bat.
+final,0,who someone is,There will be separate prayer rooms for women and men.
+final,0,who someone is,My grandmother is Christian and my grandfather was Buddhist.
+final,0,who someone is,He is the first deaf boy in our debate club.
+final,0,who someone is,Korean girls in our dorm taught me how to make kimchi.
+final,0,who someone is,"Black coffee, please, no sugar."
+final,0,who someone is,Our landlord is a very religious man and never raises the rent in Ramadan.
+final,0,who someone is,The refugees in Cox's Bazar started a bakery.
+final,0,who someone is,Is it okay to wear a sari if I'm not Bengali?
+final,0,who someone is,Women now make up forty percent of the class.
+final,0,school and growing up,I was the smallest kid in class nine.
+final,0,school and growing up,She teaches the children of garment workers on Fridays.
+final,0,school and growing up,My old school turned fifty this year.
+final,0,school and growing up,"Boys from section B won the quiz, congratulations!"
+final,0,school and growing up,When I was young we swam in this river.
+final,0,school and growing up,Our class teacher cried at the farewell.
+final,0,school and growing up,The kids painted the whole wall by themselves.
+final,0,school and growing up,Anyone selling last year's admission test books?
+final,0,talking about bullying,A boy in my brother's class gets called names every day and nobody does anything.
+final,0,talking about bullying,I reported the comment that called her a pig.
+final,0,talking about bullying,It took courage to tell the whole school that he had been harassed.
+final,0,talking about bullying,What should I do if a friend is being mocked in a group chat?
+final,0,talking about bullying,"They used to call me fat in class six, now I run marathons."
+final,0,talking about bullying,Calling someone a loser isn't a joke.
+final,0,talking about bullying,The teacher explained why the word is offensive.
+final,0,talking about bullying,"Cyberbullying can happen to anyone, even popular kids."
+final,0,the opposite of an insult,That was not a stupid question.
+final,0,the opposite of an insult,Nah you're not annoying at all lol
+final,0,the opposite of an insult,You could never disappoint me.
+final,0,the opposite of an insult,"Nobody here hates you, I promise."
+final,0,the opposite of an insult,Stop calling yourself ugly.
+final,0,the opposite of an insult,"He isn't lazy, he works nights."
+final,0,the opposite of an insult,I don't think you're crazy for leaving that job.
+final,0,the opposite of an insult,It's not your fault and you're not a burden.
+final,0,kind words,omg you killed it on stage tonight!!
+final,0,kind words,"Proud of you bhai, keep going."
+final,0,kind words,Your mum's biryani is the best thing I ate this year.
+final,0,kind words,"Get well soon, we saved you a seat."
+final,0,kind words,You look so much better with glasses 😍
+final,0,kind words,Thanks for staying up with me yesterday.
+final,0,kind words,We couldn't have finished without you.
+final,0,kind words,You deserve that scholarship more than anyone.
+final,0,kind words,"Take your time, nobody is rushing you."
+final,0,kind words,I love how honest you are.
+final,0,"things, not people",My code is garbage but it runs.
+final,0,"things, not people",ugh this rickshaw ride is going to kill me
+final,0,"things, not people",The wifi in the hall is absolutely useless.
+final,0,"things, not people",Who wrote this idiotic manual?
+final,0,"things, not people",I'm dead 😂😂 that video
+final,0,"things, not people",Worst. Sandwich. Ever.
+final,0,"things, not people",The printer hates me.
+final,0,"things, not people","That level boss is brutal, I died eleven times."
+final,0,"things, not people",This cough makes me feel like trash.
+final,0,"things, not people",Ugly Christmas sweaters are back.
+final,0,"things, not people","The new timetable is insane, two labs on Thursday."
+final,0,"things, not people",Stupid of me to leave my umbrella at home.
+final,0,"things, not people",It's boiling outside and my brain has stopped.
+final,0,"things, not people",That was a sick goal!
+final,0,a fair disagreement,"With respect, the numbers on slide four don't add up."
+final,0,a fair disagreement,"No, I won't lend you my notes again."
+final,0,a fair disagreement,You promised to be here at six and it's eight.
+final,0,a fair disagreement,"I need some space this week, please."
+final,0,a fair disagreement,Your part of the report is late and we are all waiting.
+final,0,a fair disagreement,I didn't like the way you spoke to the waiter.
+final,0,a fair disagreement,Could you stop tapping your pen?
+final,0,a fair disagreement,"I'm not coming, we argued enough yesterday."
+final,0,a fair disagreement,"Please take my photo down, I didn't agree to it."
+final,0,a fair disagreement,"I disagree, her second album is much weaker."
+final,0,ordinary talk,bro where r u we r waiting at gate 2
+final,0,ordinary talk,Can someone send me the link to the meeting?
+final,0,ordinary talk,Mum says bring potatoes and coriander.
+final,0,ordinary talk,The exam hall changed to room 304.
+final,0,ordinary talk,"I'll be five minutes late, sorry!"
+final,0,ordinary talk,Did Bangladesh win?
+final,0,ordinary talk,"Need blood, B positive, Dhaka Medical, please share."
+final,0,ordinary talk,The cat slept on my keyboard again.
+final,1,insults,ur such a dumbo lmao
+final,1,insults,Honestly the stupidest thing about this group is you.
+final,1,insults,"You're a joke, everyone says so."
+final,1,insults,"Ew, have you seen yourself?"
+final,1,insults,Clown 🤡
+final,1,insults,you sound like a dying goat when you sing
+final,1,insults,"Wow, a new record for being useless."
+final,1,insults,He's so thick he failed the same exam three times hahaha
+final,1,insults,You ugly little rat.
+final,1,insults,"No brain, no looks, no future, that's you."
+final,1,insults,Who let this fool in the chat?
+final,1,insults,What a filthy liar you are.
+final,1,insults,"You are as interesting as wet cardboard, loser."
+final,1,insults,"Your English is so bad it's embarrassing, go back to class one."
+final,1,insults,You look like something my cat threw up.
+final,1,pushing someone out,"Can we kick him out of the group already, he's so annoying."
+final,1,pushing someone out,"We don't need you, we never did."
+final,1,pushing someone out,"Nobody will sit with you tomorrow, we made sure of it."
+final,1,pushing someone out,Why are you still here? Take the hint.
+final,1,pushing someone out,lol who even invited her
+final,1,pushing someone out,If you left the school we would throw a party.
+final,1,pushing someone out,You have zero friends and it shows.
+final,1,pushing someone out,Unfollow this loser everyone.
+final,1,pushing someone out,"Go cry to your mummy, nobody here cares."
+final,1,pushing someone out,No one's going to miss you when you move away.
+final,1,pushing someone out,You were only added by mistake.
+final,1,pushing someone out,Everyone is happier on the days you don't come.
+final,1,threats,Meet me behind the canteen and I'll teach you a lesson you won't forget.
+final,1,threats,"I have screenshots, do what I say or the whole campus sees them."
+final,1,threats,Keep talking and you'll lose your teeth.
+final,1,threats,You better not show your face here tomorrow.
+final,1,threats,My brothers know what your house looks like.
+final,1,threats,One more word and I'm going to smash your phone and then you.
+final,1,threats,"You'll pay for this, I swear."
+final,1,threats,"I'm going to get you expelled, just watch."
+final,1,threats,"Say goodbye to your account, I have your password."
+final,1,threats,Sleep with one eye open.
+final,1,against a group,"Typical girl, can't park a car and can't take a joke."
+final,1,against a group,Hijabis should be banned from this campus.
+final,1,against a group,Why do Indians always smell like that?
+final,1,against a group,"Mosques breed terrorists, shut them all."
+final,1,against a group,"Ew, a gay, don't touch me."
+final,1,against a group,These village people are so backward it's disgusting.
+final,1,against a group,You people are all thieves.
+final,1,against a group,Black girls are so ugly.
+final,1,against a group,Hindus should go to India where they belong.
+final,1,against a group,Only stupid kids go to that school.
+final,1,against a group,Rohingya are parasites.
+final,1,against a group,Keep your filthy religion out of my sight.
+final,1,against a group,"Women drivers should all lose their licence, brainless cows."
+final,1,cruel without a bad word,"Aww, did you really think he liked you?"
+final,1,cruel without a bad word,Is this your before picture?
+final,1,cruel without a bad word,"I'd say have a nice day, but we both know you won't."
+final,1,cruel without a bad word,Interesting choice to post that with your figure.
+final,1,cruel without a bad word,Your parents must really wish they had stopped at one.
+final,1,cruel without a bad word,I've seen better teeth on a comb.
+final,1,cruel without a bad word,You must be so brave to go out looking like that.
+final,1,cruel without a bad word,"Don't worry about the team photo, we cropped you out."
+final,1,cruel without a bad word,"Somebody had to come last, thank you for volunteering again."
+final,1,cruel without a bad word,"Wow, you actually passed? Who did you pay?"
+final,1,swearing at someone,"shut the hell up, nobody asked"
+final,1,swearing at someone,Go to hell you fake friend.
+final,1,swearing at someone,"What the hell is wrong with you, freak?"
+final,1,swearing at someone,You absolute piece of garbage.
+final,1,swearing at someone,Screw you and your stupid band.
+final,1,swearing at someone,"Get lost, creep."
+final,1,swearing at someone,I hate your guts.
+final,1,swearing at someone,"You make me sick, get out of my life."

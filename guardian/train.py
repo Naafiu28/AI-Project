@@ -83,8 +83,8 @@ def rates(scores: np.ndarray, truth: np.ndarray) -> dict:
             "auc": round(float(roc_auc_score(truth, scores)), 4)}
 
 
-def first_version(train: list, texts: list[str]) -> np.ndarray:
-    """How most projects with this dataset work: bullying or not, and every word counts."""
+def usual_way(train: list, texts: list[str]) -> np.ndarray:
+    """How most projects with this dataset work: bullying or not, and every word counts. Only for comparison."""
     from sklearn.feature_extraction.text import TfidfVectorizer
     words = TfidfVectorizer(ngram_range=(1, 2), min_df=2, sublinear_tf=True, max_features=30_000, preprocessor=plain)
     x = words.fit_transform([tweet for tweet, _, _ in train])
@@ -138,7 +138,15 @@ def main() -> None:
         biases.append(float(one.intercept_[0]))
     a_small, a_scale = squeeze(np.stack(columns, 1))
 
+    # 3. Which words has it met often enough to say anything about them?
+    often = Counter(w["word"] for tweet, _, _ in parts["train"] for w in text.words_of(tweet))
+    met = bytearray(text.MET_BITS // 8)
+    for word in {word for word, n in often.items() if n > 4} | {w["word"] for sentence, _ in taught for w in text.words_of(sentence)}:
+        for bit in text.met_bits(word):
+            met[bit >> 3] |= 1 << (bit & 7)
+
     FOLDER.mkdir(exist_ok=True)
+    (FOLDER / "met.bin").write_bytes(bytes(met))
     (FOLDER / "attack.bin").write_bytes(small.tobytes())
     (FOLDER / "about.bin").write_bytes(a_small.tobytes())
     (FOLDER / "model.json").write_text(json.dumps({
@@ -147,8 +155,11 @@ def main() -> None:
 
     # The report -------------------------------------------------------------------
     t_texts, t_truth = attacks(parts["test"])
-    before_tweets = first_version(parts["train"], t_texts)
-    before, after = first_version(parts["train"], check_texts), score(check_texts)
+    # Version 3 of this project can't run here any more, so its scores were saved
+    old = json.loads((ROOT / "data" / "version3.json").read_text(encoding="utf-8"))["scores"]
+    if [sentence for sentence, _ in old] != check_texts:
+        raise SystemExit("data/version3.json doesn't belong to data/checks.csv")
+    before, after = np.array([one for _, one in old]), score(check_texts)
     about_test = table([text.about_features(tweet) for tweet, _, _ in parts["test"]], text.ABOUT_SIZE)
     guess = np.argmax(about_test @ (a_small * a_scale) + np.array(biases), 1)
     about_truth = np.array([names.index(ABOUT_OF[label]) for _, label, _ in parts["test"]])
@@ -165,10 +176,10 @@ def main() -> None:
         "search_words": {label: {"words": words_shown[label], "share": round(float(np.mean([bool(re.search(mark, tweet)) for tweet in by_label[label]])), 4),
                                  "share_elsewhere": round(float(np.mean([bool(re.search(mark, tweet)) for other, rows in by_label.items() if other != label for tweet in rows])), 4)}
                          for label, mark in marks.items()},
-        "on_tweets": {"first_version": rates(before_tweets, t_truth), "now": rates(score(t_texts), t_truth), "how_many": len(t_truth)},
-        "on_final_checks": {"first_version": rates(before[final], check_truth[final]), "now": rates(after[final], check_truth[final]),
+        "on_tweets": {"usual_way": rates(usual_way(parts["train"], t_texts), t_truth), "now": rates(score(t_texts), t_truth), "how_many": len(t_truth)},
+        "on_final_checks": {"version3": rates(before[final], check_truth[final]), "now": rates(after[final], check_truth[final]),
                             "harmless": int((check_truth[final] == 0).sum()), "hurtful": int((check_truth[final] == 1).sum())},
-        "on_practice_checks": {"first_version": rates(before[~final], check_truth[~final]), "now": rates(after[~final], check_truth[~final])},
+        "on_practice_checks": {"version3": rates(before[~final], check_truth[~final]), "now": rates(after[~final], check_truth[~final])},
         "kinds": {}, "sentences": [], "about": {"accuracy": round(float((guess == about_truth).mean()), 4),
                                                "recall": {name: round(float((guess[about_truth == k] == k).mean()), 4) for k, name in enumerate(names)}},
         "slope": slope,
@@ -177,8 +188,8 @@ def main() -> None:
         chosen = np.array([c["kind"] == kind and c["set"] == "final" for c in checks])
         wrong = (lambda s: s >= 0.5) if check_truth[chosen][0] == 0 else (lambda s: s < 0.5)
         report["kinds"][kind] = {"hurtful": bool(check_truth[chosen][0]), "sentences": int(chosen.sum()),
-                                 "first_version_wrong": int(wrong(before[chosen]).sum()), "now_wrong": int(wrong(after[chosen]).sum())}
-    report["sentences"] = [{"text": c["text"], "hurtful": int(c["hurtful"]), "set": c["set"], "kind": c["kind"], "first_version": round(float(b), 3), "now": round(float(a), 3)}
+                                 "version3_wrong": int(wrong(before[chosen]).sum()), "now_wrong": int(wrong(after[chosen]).sum())}
+    report["sentences"] = [{"text": c["text"], "hurtful": int(c["hurtful"]), "set": c["set"], "kind": c["kind"], "version3": round(float(b), 3), "now": round(float(a), 3)}
                            for c, b, a in zip(checks, before, after, strict=True)]
     (FOLDER / "report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({k: report[k] for k in ("tweets", "search_words", "on_tweets", "on_practice_checks", "on_final_checks", "kinds", "about", "slope")}, indent=1))
