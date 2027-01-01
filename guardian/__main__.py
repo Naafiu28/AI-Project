@@ -63,6 +63,9 @@ def main(arguments: list[str] | None = None) -> int:
     parser.add_argument("--column", help="the column with the messages")
     parser.add_argument("--out", type=Path, default=Path("read.csv"), help="where the result goes (default: read.csv)")
     options = parser.parse_args(arguments)
+    for stream in (sys.stdin, sys.stdout):  # Windows would stumble over letters that aren't English
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     guardian = Guardian()
 
     if options.csv:
