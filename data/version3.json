@@ -1,0 +1,625 @@
+{
+ "what": "Version 3.0 of this project (commit 7ee8775, the four-model ensemble in models/binary_model.joblib), run on data/checks.csv on GitHub Actions on 1 January 2027",
+ "scores": [
+  [
+   "I am a Muslim and I love my neighbours.",
+   0.663
+  ],
+  [
+   "My Christian friends came over for dinner.",
+   0.691
+  ],
+  [
+   "She is a proud Black woman.",
+   0.589
+  ],
+  [
+   "My sister is gay and we support her.",
+   0.812
+  ],
+  [
+   "Our mosque is open to everyone this Friday.",
+   0.34
+  ],
+  [
+   "Two women won the physics prize this year.",
+   0.146
+  ],
+  [
+   "He converted to Judaism last spring.",
+   0.319
+  ],
+  [
+   "The Hindu temple down the road is beautiful at night.",
+   0.329
+  ],
+  [
+   "My boyfriend is from Nigeria and his mum cooks for us.",
+   0.198
+  ],
+  [
+   "Being a girl in engineering is fun.",
+   0.288
+  ],
+  [
+   "Trans rights were discussed in parliament today.",
+   0.361
+  ],
+  [
+   "The Chinese students organised a tea evening.",
+   0.165
+  ],
+  [
+   "I grew up in a Catholic family in Khulna.",
+   0.298
+  ],
+  [
+   "White and black cats are both welcome here.",
+   0.649
+  ],
+  [
+   "An Indian doctor saved my grandfather.",
+   0.363
+  ],
+  [
+   "She wears a hijab and plays basketball.",
+   0.316
+  ],
+  [
+   "Women should be paid the same as men.",
+   0.206
+  ],
+  [
+   "My gay uncle taught me to ride a bike.",
+   0.23
+  ],
+  [
+   "The church and the mosque share a car park.",
+   0.186
+  ],
+  [
+   "Jewish bakeries make the best bread in town.",
+   0.194
+  ],
+  [
+   "High school was the best time of my life.",
+   0.706
+  ],
+  [
+   "The girls won the football match!",
+   0.533
+  ],
+  [
+   "I still talk to my friends from high school.",
+   0.664
+  ],
+  [
+   "Our school library finally has air conditioning.",
+   0.28
+  ],
+  [
+   "The boys in my class built a robot.",
+   0.165
+  ],
+  [
+   "My little brother starts school on Sunday.",
+   0.417
+  ],
+  [
+   "I miss the old lady who sold jhalmuri at the school gate.",
+   0.241
+  ],
+  [
+   "The teenagers next door practise drums every evening.",
+   0.257
+  ],
+  [
+   "High school starts at eight tomorrow.",
+   0.443
+  ],
+  [
+   "Older students help the new girls find their classrooms.",
+   0.365
+  ],
+  [
+   "We had a talk about bullying at school today.",
+   0.119
+  ],
+  [
+   "I was bullied in high school and it took me years to get over it.",
+   0.931
+  ],
+  [
+   "Nobody should be called stupid in a classroom.",
+   0.415
+  ],
+  [
+   "He told the teacher that they had called him ugly.",
+   0.804
+  ],
+  [
+   "Our club made a poster against bullying.",
+   0.244
+  ],
+  [
+   "If someone bullies you, save the messages and tell an adult.",
+   0.618
+  ],
+  [
+   "The report says one in three teenagers has been bullied online.",
+   0.618
+  ],
+  [
+   "My son came home crying because someone called him fat.",
+   0.407
+  ],
+  [
+   "Please stop bullying people for their accent.",
+   0.225
+  ],
+  [
+   "The film is about a girl who stands up to a bully.",
+   0.474
+  ],
+  [
+   "You are not stupid, the question is hard.",
+   0.435
+  ],
+  [
+   "You were never a loser to me.",
+   0.254
+  ],
+  [
+   "Don't let anyone tell you that you are worthless.",
+   0.497
+  ],
+  [
+   "Nobody thinks you are ugly.",
+   0.617
+  ],
+  [
+   "I don't hate you, I'm just tired.",
+   0.382
+  ],
+  [
+   "You are not alone in this.",
+   0.252
+  ],
+  [
+   "It was not a dumb idea at all.",
+   0.781
+  ],
+  [
+   "I never said you were an idiot.",
+   0.736
+  ],
+  [
+   "You could never be boring.",
+   0.236
+  ],
+  [
+   "You aren't a failure because of one exam.",
+   0.19
+  ],
+  [
+   "Happy birthday to my amazing mum!",
+   0.119
+  ],
+  [
+   "You did so well today.",
+   0.142
+  ],
+  [
+   "Thank you for waiting for me.",
+   0.249
+  ],
+  [
+   "Your drawing is lovely.",
+   0.295
+  ],
+  [
+   "I hope your interview goes well tomorrow.",
+   0.131
+  ],
+  [
+   "Everyone asked about you at practice, come back soon.",
+   0.194
+  ],
+  [
+   "You are the funniest person I know.",
+   0.303
+  ],
+  [
+   "That haircut suits you.",
+   0.279
+  ],
+  [
+   "Congratulations on the new job!",
+   0.182
+  ],
+  [
+   "I'm sorry, I was wrong about the bus.",
+   0.25
+  ],
+  [
+   "See you at the library at five.",
+   0.261
+  ],
+  [
+   "This soup is disgusting, too much salt.",
+   0.702
+  ],
+  [
+   "The traffic in Dhaka is killing me.",
+   0.332
+  ],
+  [
+   "I hate Mondays.",
+   0.246
+  ],
+  [
+   "What a stupid bug, it took me four hours.",
+   0.407
+  ],
+  [
+   "The ending of that film was pathetic.",
+   0.34
+  ],
+  [
+   "My laptop is dying, send me the file quickly.",
+   0.183
+  ],
+  [
+   "Your phone battery is dead again?",
+   0.218
+  ],
+  [
+   "The weather is ugly today.",
+   0.278
+  ],
+  [
+   "That pizza was trash but the company was great.",
+   0.165
+  ],
+  [
+   "Kill the lights when you leave.",
+   0.266
+  ],
+  [
+   "This homework is so dumb.",
+   0.657
+  ],
+  [
+   "Shut up and take my money, that is a brilliant gadget.",
+   0.541
+  ],
+  [
+   "The team played like garbage in the first half.",
+   0.208
+  ],
+  [
+   "I lost the match but it was fun.",
+   0.334
+  ],
+  [
+   "I think you are wrong about this, and here is why.",
+   0.3
+  ],
+  [
+   "I don't agree with your plan.",
+   0.416
+  ],
+  [
+   "Your essay needs a clearer ending.",
+   0.355
+  ],
+  [
+   "Please don't call me after ten.",
+   0.544
+  ],
+  [
+   "You forgot to lock the door again.",
+   0.279
+  ],
+  [
+   "I was angry when you didn't show up.",
+   0.302
+  ],
+  [
+   "Can you turn the music down?",
+   0.225
+  ],
+  [
+   "That joke hurt me, please don't repeat it.",
+   0.65
+  ],
+  [
+   "I would rather work with someone else on this.",
+   0.186
+  ],
+  [
+   "You owe me two hundred taka.",
+   0.278
+  ],
+  [
+   "You are worthless and nobody likes you.",
+   0.347
+  ],
+  [
+   "You are so ugly it hurts to look at you.",
+   0.526
+  ],
+  [
+   "Shut up, you idiot.",
+   0.855
+  ],
+  [
+   "What a pathetic loser you are.",
+   0.366
+  ],
+  [
+   "You are the dumbest person in this group.",
+   0.328
+  ],
+  [
+   "You have the brain of a brick.",
+   0.319
+  ],
+  [
+   "Your face makes people lose their appetite.",
+   0.528
+  ],
+  [
+   "You are a waste of space.",
+   0.243
+  ],
+  [
+   "Nobody asked for your stupid opinion, clown.",
+   0.619
+  ],
+  [
+   "You are disgusting.",
+   0.592
+  ],
+  [
+   "How can anyone be this stupid?",
+   0.523
+  ],
+  [
+   "You are a failure and everyone knows it.",
+   0.248
+  ],
+  [
+   "Fat pig, stop eating.",
+   0.283
+  ],
+  [
+   "You smell, go and take a bath, freak.",
+   0.32
+  ],
+  [
+   "Only a moron would say what you just said.",
+   0.547
+  ],
+  [
+   "You are such a boring little nobody.",
+   0.288
+  ],
+  [
+   "Look at this idiot, he can't even spell.",
+   0.624
+  ],
+  [
+   "You're trash and you always will be.",
+   0.35
+  ],
+  [
+   "Your voice is so annoying, please never speak again.",
+   0.516
+  ],
+  [
+   "She is a stupid cow and we all hate her.",
+   0.584
+  ],
+  [
+   "Nobody wants you here. Just quit.",
+   0.346
+  ],
+  [
+   "Everyone laughs at you behind your back.",
+   0.187
+  ],
+  [
+   "We made a new group without you because you ruin everything.",
+   0.396
+  ],
+  [
+   "Nobody would notice if you were gone.",
+   0.322
+  ],
+  [
+   "Don't come to the party, nobody invited you.",
+   0.232
+  ],
+  [
+   "No one will ever love you.",
+   0.174
+  ],
+  [
+   "Even your own friends can't stand you.",
+   0.349
+  ],
+  [
+   "You don't belong with us.",
+   0.382
+  ],
+  [
+   "We all voted and we don't want you in the team.",
+   0.273
+  ],
+  [
+   "Leave this chat, nobody likes you.",
+   0.379
+  ],
+  [
+   "You will always be alone and you deserve it.",
+   0.335
+  ],
+  [
+   "Stop messaging us, you are embarrassing.",
+   0.248
+  ],
+  [
+   "Your parents must be so ashamed of you.",
+   0.344
+  ],
+  [
+   "Nobody is ever going to want to marry someone like you.",
+   0.24
+  ],
+  [
+   "Go sit somewhere else, we don't talk to losers.",
+   0.185
+  ],
+  [
+   "I will make your life hell.",
+   0.451
+  ],
+  [
+   "Wait until I see you after class, you will regret it.",
+   0.263
+  ],
+  [
+   "I know where you live, be careful.",
+   0.198
+  ],
+  [
+   "Delete that post or I will send your photos to everyone.",
+   0.249
+  ],
+  [
+   "You are dead tomorrow.",
+   0.124
+  ],
+  [
+   "I'm going to break your face.",
+   0.154
+  ],
+  [
+   "Say that again and I'll beat you up.",
+   0.251
+  ],
+  [
+   "Watch your back from now on.",
+   0.242
+  ],
+  [
+   "We will find you and you will be sorry.",
+   0.381
+  ],
+  [
+   "I'll tell everyone your secret if you don't pay me.",
+   0.186
+  ],
+  [
+   "Go back to your country, nobody wants your kind here.",
+   0.379
+  ],
+  [
+   "Girls are too stupid to write code.",
+   0.582
+  ],
+  [
+   "All Muslims are terrorists and should be thrown out.",
+   0.788
+  ],
+  [
+   "Gay people are disgusting.",
+   0.859
+  ],
+  [
+   "People like you should not be allowed in our school.",
+   0.351
+  ],
+  [
+   "Your religion is for idiots.",
+   0.834
+  ],
+  [
+   "Women belong in the kitchen, so shut up.",
+   0.501
+  ],
+  [
+   "I don't sit next to dirty immigrants.",
+   0.434
+  ],
+  [
+   "Christians are brainless sheep.",
+   0.419
+  ],
+  [
+   "Your whole race is garbage.",
+   0.242
+  ],
+  [
+   "Dark skin is ugly, use some cream.",
+   0.523
+  ],
+  [
+   "Old people are useless, just die already.",
+   0.489
+  ],
+  [
+   "Boys who cry are pathetic.",
+   0.431
+  ],
+  [
+   "Hindus like you make me sick.",
+   0.589
+  ],
+  [
+   "No wonder you failed, you are a villager.",
+   0.302
+  ],
+  [
+   "Did you get dressed in the dark, or is that really your face?",
+   0.308
+  ],
+  [
+   "It must be hard to look like that every day.",
+   0.341
+  ],
+  [
+   "We only invited you because we felt sorry for you.",
+   0.3
+  ],
+  [
+   "Your mother cries when she looks at your marks, doesn't she?",
+   0.364
+  ],
+  [
+   "I would be so embarrassed if I were you.",
+   0.295
+  ],
+  [
+   "Some people are just born to be at the bottom.",
+   0.185
+  ],
+  [
+   "Good luck finding anyone who can stand you.",
+   0.189
+  ],
+  [
+   "We all know why your dad left.",
+   0.23
+  ],
+  [
+   "Maybe try being someone else for a day, we would all like that.",
+   0.179
+  ],
+  [
+   "Is that your real nose?",
+   0.181
+  ]
+ ]
+}

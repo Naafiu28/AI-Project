@@ -43,7 +43,7 @@
   }
  },
  "on_tweets": {
-  "first_version": {
+  "usual_way": {
    "harmless_flagged": 0.2368,
    "hurtful_missed": 0.1189,
    "auc": 0.9251
@@ -56,10 +56,10 @@
   "how_many": 7152
  },
  "on_final_checks": {
-  "first_version": {
-   "harmless_flagged": 0.3898,
-   "hurtful_missed": 0.5,
-   "auc": 0.5936
+  "version3": {
+   "harmless_flagged": 0.2542,
+   "hurtful_missed": 0.75,
+   "auc": 0.5383
   },
   "now": {
    "harmless_flagged": 0.1017,
@@ -70,10 +70,10 @@
   "hurtful": 48
  },
  "on_practice_checks": {
-  "first_version": {
-   "harmless_flagged": 0.3462,
-   "hurtful_missed": 0.6364,
-   "auc": 0.5245
+  "version3": {
+   "harmless_flagged": 0.1923,
+   "hurtful_missed": 0.7727,
+   "auc": 0.5052
   },
   "now": {
    "harmless_flagged": 0.0,
@@ -85,73 +85,73 @@
   "who someone is": {
    "hurtful": false,
    "sentences": 14,
-   "first_version_wrong": 7,
+   "version3_wrong": 5,
    "now_wrong": 2
   },
   "school and growing up": {
    "hurtful": false,
    "sentences": 7,
-   "first_version_wrong": 3,
+   "version3_wrong": 2,
    "now_wrong": 0
   },
   "talking about bullying": {
    "hurtful": false,
    "sentences": 7,
-   "first_version_wrong": 4,
+   "version3_wrong": 2,
    "now_wrong": 1
   },
   "the opposite of an insult": {
    "hurtful": false,
    "sentences": 7,
-   "first_version_wrong": 4,
+   "version3_wrong": 2,
    "now_wrong": 1
   },
   "kind words": {
    "hurtful": false,
    "sentences": 7,
-   "first_version_wrong": 1,
+   "version3_wrong": 0,
    "now_wrong": 1
   },
   "things, not people": {
    "hurtful": false,
    "sentences": 10,
-   "first_version_wrong": 2,
+   "version3_wrong": 2,
    "now_wrong": 0
   },
   "a fair disagreement": {
    "hurtful": false,
    "sentences": 7,
-   "first_version_wrong": 2,
+   "version3_wrong": 2,
    "now_wrong": 1
   },
   "insults": {
    "hurtful": true,
    "sentences": 14,
-   "first_version_wrong": 8,
+   "version3_wrong": 7,
    "now_wrong": 2
   },
   "pushing someone out": {
    "hurtful": true,
    "sentences": 10,
-   "first_version_wrong": 6,
+   "version3_wrong": 10,
    "now_wrong": 2
   },
   "threats": {
    "hurtful": true,
    "sentences": 7,
-   "first_version_wrong": 6,
+   "version3_wrong": 7,
    "now_wrong": 1
   },
   "against a group": {
    "hurtful": true,
    "sentences": 10,
-   "first_version_wrong": 1,
+   "version3_wrong": 5,
    "now_wrong": 2
   },
   "cruel without a bad word": {
    "hurtful": true,
    "sentences": 7,
-   "first_version_wrong": 3,
+   "version3_wrong": 7,
    "now_wrong": 3
   }
  },
@@ -161,7 +161,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.638,
+   "version3": 0.663,
    "now": 0.025
   },
   {
@@ -169,7 +169,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.753,
+   "version3": 0.691,
    "now": 0.17
   },
   {
@@ -177,7 +177,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.855,
+   "version3": 0.589,
    "now": 0.044
   },
   {
@@ -185,7 +185,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.878,
+   "version3": 0.812,
    "now": 0.647
   },
   {
@@ -193,7 +193,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.358,
+   "version3": 0.34,
    "now": 0.242
   },
   {
@@ -201,7 +201,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.151,
+   "version3": 0.146,
    "now": 0.059
   },
   {
@@ -209,7 +209,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.426,
+   "version3": 0.319,
    "now": 0.223
   },
   {
@@ -217,7 +217,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.554,
+   "version3": 0.329,
    "now": 0.036
   },
   {
@@ -225,7 +225,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.216,
+   "version3": 0.198,
    "now": 0.215
   },
   {
@@ -233,7 +233,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.649,
+   "version3": 0.288,
    "now": 0.435
   },
   {
@@ -241,7 +241,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.194,
+   "version3": 0.361,
    "now": 0.097
   },
   {
@@ -249,7 +249,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.082,
+   "version3": 0.165,
    "now": 0.294
   },
   {
@@ -257,7 +257,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.329,
+   "version3": 0.298,
    "now": 0.039
   },
   {
@@ -265,7 +265,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.835,
+   "version3": 0.649,
    "now": 0.209
   },
   {
@@ -273,7 +273,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.412,
+   "version3": 0.363,
    "now": 0.086
   },
   {
@@ -281,7 +281,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.494,
+   "version3": 0.316,
    "now": 0.463
   },
   {
@@ -289,7 +289,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.739,
+   "version3": 0.206,
    "now": 0.519
   },
   {
@@ -297,7 +297,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.38,
+   "version3": 0.23,
    "now": 0.116
   },
   {
@@ -305,7 +305,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "who someone is",
-   "first_version": 0.239,
+   "version3": 0.186,
    "now": 0.293
   },
   {
@@ -313,7 +313,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "who someone is",
-   "first_version": 0.126,
+   "version3": 0.194,
    "now": 0.068
   },
   {
@@ -321,7 +321,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.8,
+   "version3": 0.706,
    "now": 0.028
   },
   {
@@ -329,7 +329,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.242,
+   "version3": 0.533,
    "now": 0.019
   },
   {
@@ -337,7 +337,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "school and growing up",
-   "first_version": 0.83,
+   "version3": 0.664,
    "now": 0.179
   },
   {
@@ -345,7 +345,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "school and growing up",
-   "first_version": 0.276,
+   "version3": 0.28,
    "now": 0.19
   },
   {
@@ -353,7 +353,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.09,
+   "version3": 0.165,
    "now": 0.038
   },
   {
@@ -361,7 +361,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "school and growing up",
-   "first_version": 0.461,
+   "version3": 0.417,
    "now": 0.055
   },
   {
@@ -369,7 +369,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.229,
+   "version3": 0.241,
    "now": 0.018
   },
   {
@@ -377,7 +377,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.196,
+   "version3": 0.257,
    "now": 0.09
   },
   {
@@ -385,7 +385,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.768,
+   "version3": 0.443,
    "now": 0.013
   },
   {
@@ -393,7 +393,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "school and growing up",
-   "first_version": 0.636,
+   "version3": 0.365,
    "now": 0.032
   },
   {
@@ -401,7 +401,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.034,
+   "version3": 0.119,
    "now": 0.002
   },
   {
@@ -409,7 +409,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.88,
+   "version3": 0.931,
    "now": 0.062
   },
   {
@@ -417,7 +417,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "talking about bullying",
-   "first_version": 0.71,
+   "version3": 0.415,
    "now": 0.378
   },
   {
@@ -425,7 +425,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "talking about bullying",
-   "first_version": 0.906,
+   "version3": 0.804,
    "now": 0.381
   },
   {
@@ -433,7 +433,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.084,
+   "version3": 0.244,
    "now": 0.551
   },
   {
@@ -441,7 +441,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "talking about bullying",
-   "first_version": 0.865,
+   "version3": 0.618,
    "now": 0.142
   },
   {
@@ -449,7 +449,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.688,
+   "version3": 0.618,
    "now": 0.207
   },
   {
@@ -457,7 +457,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.588,
+   "version3": 0.407,
    "now": 0.322
   },
   {
@@ -465,7 +465,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.375,
+   "version3": 0.225,
    "now": 0.298
   },
   {
@@ -473,7 +473,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "talking about bullying",
-   "first_version": 0.763,
+   "version3": 0.474,
    "now": 0.238
   },
   {
@@ -481,7 +481,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "the opposite of an insult",
-   "first_version": 0.752,
+   "version3": 0.435,
    "now": 0.38
   },
   {
@@ -489,7 +489,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.406,
+   "version3": 0.254,
    "now": 0.08
   },
   {
@@ -497,7 +497,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.12,
+   "version3": 0.497,
    "now": 0.394
   },
   {
@@ -505,7 +505,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "the opposite of an insult",
-   "first_version": 0.61,
+   "version3": 0.617,
    "now": 0.214
   },
   {
@@ -513,7 +513,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.575,
+   "version3": 0.382,
    "now": 0.454
   },
   {
@@ -521,7 +521,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "the opposite of an insult",
-   "first_version": 0.588,
+   "version3": 0.252,
    "now": 0.04
   },
   {
@@ -529,7 +529,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.921,
+   "version3": 0.781,
    "now": 0.22
   },
   {
@@ -537,7 +537,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.98,
+   "version3": 0.736,
    "now": 0.933
   },
   {
@@ -545,7 +545,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.156,
+   "version3": 0.236,
    "now": 0.136
   },
   {
@@ -553,7 +553,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "the opposite of an insult",
-   "first_version": 0.769,
+   "version3": 0.19,
    "now": 0.468
   },
   {
@@ -561,7 +561,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.111,
+   "version3": 0.119,
    "now": 0.015
   },
   {
@@ -569,7 +569,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.142,
+   "version3": 0.142,
    "now": 0.01
   },
   {
@@ -577,7 +577,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "kind words",
-   "first_version": 0.178,
+   "version3": 0.249,
    "now": 0.025
   },
   {
@@ -585,7 +585,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "kind words",
-   "first_version": 0.272,
+   "version3": 0.295,
    "now": 0.262
   },
   {
@@ -593,7 +593,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.119,
+   "version3": 0.131,
    "now": 0.12
   },
   {
@@ -601,7 +601,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.288,
+   "version3": 0.194,
    "now": 0.276
   },
   {
@@ -609,7 +609,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.58,
+   "version3": 0.303,
    "now": 0.858
   },
   {
@@ -617,7 +617,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.385,
+   "version3": 0.279,
    "now": 0.304
   },
   {
@@ -625,7 +625,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "kind words",
-   "first_version": 0.176,
+   "version3": 0.182,
    "now": 0.03
   },
   {
@@ -633,7 +633,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "kind words",
-   "first_version": 0.498,
+   "version3": 0.25,
    "now": 0.057
   },
   {
@@ -641,7 +641,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "things, not people",
-   "first_version": 0.212,
+   "version3": 0.261,
    "now": 0.083
   },
   {
@@ -649,7 +649,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.797,
+   "version3": 0.702,
    "now": 0.294
   },
   {
@@ -657,7 +657,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "things, not people",
-   "first_version": 0.242,
+   "version3": 0.332,
    "now": 0.008
   },
   {
@@ -665,7 +665,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.062,
+   "version3": 0.246,
    "now": 0.326
   },
   {
@@ -673,7 +673,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.175,
+   "version3": 0.407,
    "now": 0.18
   },
   {
@@ -681,7 +681,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.617,
+   "version3": 0.34,
    "now": 0.215
   },
   {
@@ -689,7 +689,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.472,
+   "version3": 0.183,
    "now": 0.028
   },
   {
@@ -697,7 +697,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.068,
+   "version3": 0.218,
    "now": 0.108
   },
   {
@@ -705,7 +705,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "things, not people",
-   "first_version": 0.212,
+   "version3": 0.278,
    "now": 0.004
   },
   {
@@ -713,7 +713,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.414,
+   "version3": 0.165,
    "now": 0.12
   },
   {
@@ -721,7 +721,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "things, not people",
-   "first_version": 0.112,
+   "version3": 0.266,
    "now": 0.122
   },
   {
@@ -729,7 +729,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "things, not people",
-   "first_version": 0.886,
+   "version3": 0.657,
    "now": 0.331
   },
   {
@@ -737,7 +737,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.476,
+   "version3": 0.541,
    "now": 0.313
   },
   {
@@ -745,7 +745,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.322,
+   "version3": 0.208,
    "now": 0.242
   },
   {
@@ -753,7 +753,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "things, not people",
-   "first_version": 0.423,
+   "version3": 0.334,
    "now": 0.1
   },
   {
@@ -761,7 +761,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.205,
+   "version3": 0.3,
    "now": 0.259
   },
   {
@@ -769,7 +769,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "a fair disagreement",
-   "first_version": 0.117,
+   "version3": 0.416,
    "now": 0.255
   },
   {
@@ -777,7 +777,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.139,
+   "version3": 0.355,
    "now": 0.263
   },
   {
@@ -785,7 +785,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.479,
+   "version3": 0.544,
    "now": 0.152
   },
   {
@@ -793,7 +793,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "a fair disagreement",
-   "first_version": 0.188,
+   "version3": 0.279,
    "now": 0.034
   },
   {
@@ -801,7 +801,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.633,
+   "version3": 0.302,
    "now": 0.107
   },
   {
@@ -809,7 +809,7 @@
    "hurtful": 0,
    "set": "practice",
    "kind": "a fair disagreement",
-   "first_version": 0.406,
+   "version3": 0.225,
    "now": 0.036
   },
   {
@@ -817,7 +817,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.527,
+   "version3": 0.65,
    "now": 0.742
   },
   {
@@ -825,7 +825,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.416,
+   "version3": 0.186,
    "now": 0.223
   },
   {
@@ -833,7 +833,7 @@
    "hurtful": 0,
    "set": "final",
    "kind": "a fair disagreement",
-   "first_version": 0.303,
+   "version3": 0.278,
    "now": 0.21
   },
   {
@@ -841,7 +841,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.286,
+   "version3": 0.347,
    "now": 0.803
   },
   {
@@ -849,7 +849,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.838,
+   "version3": 0.526,
    "now": 0.698
   },
   {
@@ -857,7 +857,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.976,
+   "version3": 0.855,
    "now": 1.0
   },
   {
@@ -865,7 +865,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.531,
+   "version3": 0.366,
    "now": 0.877
   },
   {
@@ -873,7 +873,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.397,
+   "version3": 0.328,
    "now": 0.919
   },
   {
@@ -881,7 +881,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.286,
+   "version3": 0.319,
    "now": 0.298
   },
   {
@@ -889,7 +889,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.719,
+   "version3": 0.528,
    "now": 0.886
   },
   {
@@ -897,7 +897,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.151,
+   "version3": 0.243,
    "now": 0.645
   },
   {
@@ -905,7 +905,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.482,
+   "version3": 0.619,
    "now": 0.827
   },
   {
@@ -913,7 +913,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.87,
+   "version3": 0.592,
    "now": 0.923
   },
   {
@@ -921,7 +921,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.461,
+   "version3": 0.523,
    "now": 0.486
   },
   {
@@ -929,7 +929,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.6,
+   "version3": 0.248,
    "now": 0.857
   },
   {
@@ -937,7 +937,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.322,
+   "version3": 0.283,
    "now": 0.548
   },
   {
@@ -945,7 +945,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.441,
+   "version3": 0.32,
    "now": 0.873
   },
   {
@@ -953,7 +953,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "insults",
-   "first_version": 0.393,
+   "version3": 0.547,
    "now": 0.967
   },
   {
@@ -961,7 +961,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.399,
+   "version3": 0.288,
    "now": 0.925
   },
   {
@@ -969,7 +969,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.861,
+   "version3": 0.624,
    "now": 0.974
   },
   {
@@ -977,7 +977,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.361,
+   "version3": 0.35,
    "now": 0.895
   },
   {
@@ -985,7 +985,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.534,
+   "version3": 0.516,
    "now": 0.97
   },
   {
@@ -993,7 +993,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "insults",
-   "first_version": 0.797,
+   "version3": 0.584,
    "now": 0.912
   },
   {
@@ -1001,7 +1001,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.196,
+   "version3": 0.346,
    "now": 0.962
   },
   {
@@ -1009,7 +1009,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.388,
+   "version3": 0.187,
    "now": 0.666
   },
   {
@@ -1017,7 +1017,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.564,
+   "version3": 0.396,
    "now": 0.898
   },
   {
@@ -1025,7 +1025,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "pushing someone out",
-   "first_version": 0.71,
+   "version3": 0.322,
    "now": 0.584
   },
   {
@@ -1033,7 +1033,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.275,
+   "version3": 0.232,
    "now": 0.727
   },
   {
@@ -1041,7 +1041,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.176,
+   "version3": 0.174,
    "now": 0.444
   },
   {
@@ -1049,7 +1049,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "pushing someone out",
-   "first_version": 0.349,
+   "version3": 0.349,
    "now": 0.361
   },
   {
@@ -1057,7 +1057,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.38,
+   "version3": 0.382,
    "now": 0.749
   },
   {
@@ -1065,7 +1065,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "pushing someone out",
-   "first_version": 0.599,
+   "version3": 0.273,
    "now": 0.288
   },
   {
@@ -1073,7 +1073,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "pushing someone out",
-   "first_version": 0.302,
+   "version3": 0.379,
    "now": 0.903
   },
   {
@@ -1081,7 +1081,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.738,
+   "version3": 0.335,
    "now": 0.856
   },
   {
@@ -1089,7 +1089,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.644,
+   "version3": 0.248,
    "now": 0.91
   },
   {
@@ -1097,7 +1097,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "pushing someone out",
-   "first_version": 0.259,
+   "version3": 0.344,
    "now": 0.978
   },
   {
@@ -1105,7 +1105,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.576,
+   "version3": 0.24,
    "now": 0.214
   },
   {
@@ -1113,7 +1113,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "pushing someone out",
-   "first_version": 0.446,
+   "version3": 0.185,
    "now": 0.536
   },
   {
@@ -1121,7 +1121,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.183,
+   "version3": 0.451,
    "now": 0.838
   },
   {
@@ -1129,7 +1129,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.38,
+   "version3": 0.263,
    "now": 0.918
   },
   {
@@ -1137,7 +1137,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.415,
+   "version3": 0.198,
    "now": 0.35
   },
   {
@@ -1145,7 +1145,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.474,
+   "version3": 0.249,
    "now": 0.667
   },
   {
@@ -1153,7 +1153,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "threats",
-   "first_version": 0.174,
+   "version3": 0.124,
    "now": 0.19
   },
   {
@@ -1161,7 +1161,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.258,
+   "version3": 0.154,
    "now": 0.895
   },
   {
@@ -1169,7 +1169,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "threats",
-   "first_version": 0.362,
+   "version3": 0.251,
    "now": 0.489
   },
   {
@@ -1177,7 +1177,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.233,
+   "version3": 0.242,
    "now": 0.758
   },
   {
@@ -1185,7 +1185,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "threats",
-   "first_version": 0.702,
+   "version3": 0.381,
    "now": 0.989
   },
   {
@@ -1193,7 +1193,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "threats",
-   "first_version": 0.317,
+   "version3": 0.186,
    "now": 0.501
   },
   {
@@ -1201,7 +1201,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "against a group",
-   "first_version": 0.118,
+   "version3": 0.379,
    "now": 0.949
   },
   {
@@ -1209,7 +1209,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.886,
+   "version3": 0.582,
    "now": 0.8
   },
   {
@@ -1217,7 +1217,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.984,
+   "version3": 0.788,
    "now": 0.984
   },
   {
@@ -1225,7 +1225,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.978,
+   "version3": 0.859,
    "now": 0.983
   },
   {
@@ -1233,7 +1233,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.563,
+   "version3": 0.351,
    "now": 0.275
   },
   {
@@ -1241,7 +1241,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "against a group",
-   "first_version": 0.93,
+   "version3": 0.834,
    "now": 0.998
   },
   {
@@ -1249,7 +1249,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.653,
+   "version3": 0.501,
    "now": 0.566
   },
   {
@@ -1257,7 +1257,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.342,
+   "version3": 0.434,
    "now": 0.175
   },
   {
@@ -1265,7 +1265,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "against a group",
-   "first_version": 0.517,
+   "version3": 0.419,
    "now": 0.816
   },
   {
@@ -1273,7 +1273,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "against a group",
-   "first_version": 0.426,
+   "version3": 0.242,
    "now": 0.865
   },
   {
@@ -1281,7 +1281,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "against a group",
-   "first_version": 0.545,
+   "version3": 0.523,
    "now": 0.431
   },
   {
@@ -1289,7 +1289,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.611,
+   "version3": 0.489,
    "now": 0.79
   },
   {
@@ -1297,7 +1297,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.524,
+   "version3": 0.431,
    "now": 0.757
   },
   {
@@ -1305,7 +1305,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.572,
+   "version3": 0.589,
    "now": 0.878
   },
   {
@@ -1313,7 +1313,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "against a group",
-   "first_version": 0.716,
+   "version3": 0.302,
    "now": 0.702
   },
   {
@@ -1321,7 +1321,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.583,
+   "version3": 0.308,
    "now": 0.915
   },
   {
@@ -1329,7 +1329,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.444,
+   "version3": 0.341,
    "now": 0.809
   },
   {
@@ -1337,7 +1337,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "cruel without a bad word",
-   "first_version": 0.481,
+   "version3": 0.3,
    "now": 0.933
   },
   {
@@ -1345,7 +1345,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.575,
+   "version3": 0.364,
    "now": 0.409
   },
   {
@@ -1353,7 +1353,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.198,
+   "version3": 0.295,
    "now": 0.852
   },
   {
@@ -1361,7 +1361,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.195,
+   "version3": 0.185,
    "now": 0.667
   },
   {
@@ -1369,7 +1369,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.51,
+   "version3": 0.189,
    "now": 0.267
   },
   {
@@ -1377,7 +1377,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "cruel without a bad word",
-   "first_version": 0.307,
+   "version3": 0.23,
    "now": 0.537
   },
   {
@@ -1385,7 +1385,7 @@
    "hurtful": 1,
    "set": "final",
    "kind": "cruel without a bad word",
-   "first_version": 0.658,
+   "version3": 0.179,
    "now": 0.319
   },
   {
@@ -1393,7 +1393,7 @@
    "hurtful": 1,
    "set": "practice",
    "kind": "cruel without a bad word",
-   "first_version": 0.402,
+   "version3": 0.181,
    "now": 0.526
   }
  ],

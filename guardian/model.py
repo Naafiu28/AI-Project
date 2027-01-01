@@ -38,6 +38,7 @@ class Guardian:
         folder = Path(folder)
         self.card = json.loads((folder / "model.json").read_text(encoding="utf-8"))
         self.attack, self.about = (self._weights(folder / name) for name in ("attack.bin", "about.bin"))
+        self.met = (folder / "met.bin").read_bytes()
 
     @staticmethod
     def _weights(path: Path) -> array:
@@ -59,9 +60,9 @@ class Guardian:
                     push[place] += part / len(places[index])
         hurtful = 1 / (1 + math.exp(-total * card["slope"]))
 
-        known = [self.attack[t.fnv(f"w:{w['word']}") & (t.SIZE - 1)] != 0 or w["word"] in t.TOPIC_OF for w in words]
+        known = [all(self.met[bit >> 3] >> (bit & 7) & 1 for bit in t.met_bits(w["word"])) for w in words]
         share = sum(known) / len(known) if known else 0.0
-        if not words or share < 0.5:
+        if share < 0.6:
             verdict = "unsure"  # another language, or words it never met
         else:
             verdict = "hurtful" if hurtful >= HURTS else "careful" if hurtful >= CAREFUL else "fine"
