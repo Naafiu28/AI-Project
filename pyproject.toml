@@ -23,4 +23,5 @@ ignore = ["RUF001", "RUF002", "RUF003", "E731", "RUF012", "RUF100", "SIM905"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "-q"
