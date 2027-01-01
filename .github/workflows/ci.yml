@@ -63,6 +63,10 @@ jobs:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -qq python3-tk xvfb imagemagick > /dev/null
       - run: PYTHONPATH=. xvfb-run -s "-screen 0 920x680x24" /usr/bin/python3 tests/window.py pictures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-app
+          path: pictures
       - run: for f in pictures/*.png; do echo "PNGSTART $(basename "$f" .png)"; base64 -w 100 "$f"; echo PNGEND; done
 
   training:
