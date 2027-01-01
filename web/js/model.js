@@ -1,5 +1,5 @@
 // guardian/model.py in JavaScript. Everything happens on this device; no message is sent anywhere.
-import { aboutFeatures, features, metBits } from './text.js';
+import { TOPIC_OF, aboutFeatures, features, metBits, wordsOf } from './text.js';
 
 export const HURTS = 0.5, CAREFUL = 0.35;
 const DISTRESS = /\b(?:i|me|my)\b[^.!?\n]{0,40}\b(?:want to die|wanna die|kill myself|end my life|hurt myself|harm myself|cut myself|suicide|suicidal|better off dead)\b|\b(?:do not|don't|dont) want to (?:live|be alive|exist)\b/i;
@@ -42,16 +42,19 @@ export class Guardian {
       if (last?.start === start) last.push += push[i];
       else merged.push({ text: letters.slice(start, end).join(''), start, end, push: push[i] });
     });
-    return { hurtful, verdict, about: this.#about(message), words: merged, known, distress: DISTRESS.test(message) };
+    return { hurtful, verdict, about: this.topic(message), words: merged, known, distress: DISTRESS.test(message) };
   }
 
-  #about(message) {
+  topic(message) {
     const { bias, scale, classes } = this.card.about;
     const scores = [...bias];
     for (const [index, value] of aboutFeatures(message)) {
       for (let k = 0; k < classes.length; k++) scores[k] += this.about[index * classes.length + k] * scale * value;
     }
     const best = classes[scores.indexOf(Math.max(...scores))];
-    return best === 'none' ? null : best;
+    if (best !== 'none') return best;
+    // The tweets about school are nearly all about bullies, so a quiet school day needs a second look
+    const named = wordsOf(message).map(({ word }) => TOPIC_OF.get(word));
+    return ['religion', 'school'].find((one) => named.filter((other) => other === one).length > 1) ?? null;
   }
 }

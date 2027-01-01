@@ -55,6 +55,17 @@ URL = re.compile(r"(?:https?://|www\.)\S+")
 NAME = re.compile(r"(?<![\w.])@\w+")
 WORD = re.compile(r"[a-z0-9@$!*'’‘`]*[a-z][a-z0-9@$!*'’‘`]*")
 PAUSE = re.compile(r"[.,;:?!\n]")
+STRETCHED = re.compile(r"(.)\1{2,}")
+
+
+def unstretched(word: str) -> str:
+    """"stupiiiid" is "stupid" and "gooood" is "good": a letter that comes three times or more
+    is written once, or twice in the places where English often doubles it."""
+    def short(found: re.Match) -> str:
+        letter, at = found.group(1), found.start()
+        twice = (letter in "eo" and found.end() < len(word)) or (letter == "l" and at > 0 and word[at - 1] in "aeiu")
+        return letter * (2 if twice else 1)
+    return STRETCHED.sub(short, word)
 
 
 def words_of(text: str) -> list[dict]:
@@ -75,7 +86,7 @@ def words_of(text: str) -> list[dict]:
             denied = 0
         last_end = end
         plain = raw.translate(LOOKALIKE) if any(c.isalpha() for c in raw) else raw
-        plain = re.sub(r"(.)\1{2,}", r"\1\1", plain)
+        plain = unstretched(plain)
         for ending, full in ENDINGS:
             if plain.endswith(ending):
                 plain = plain[:-len(ending)] + full
@@ -121,9 +132,8 @@ def features(text: str) -> tuple[dict[int, float], dict[int, list[int]], list[di
                 for size in (3, 4, 5):
                     for at in range(len(shape) - size + 1):
                         add(f"c:{mark}{shape[at:at + size]}", [i])
-        if i:
-            if not (topic and plain[i - 1].startswith("<")):
-                add(f"w:{plain[i - 1]} {plain[i]}", [i - 1, i])
+        if i and not (topic and plain[i - 1].startswith("<")):
+            add(f"w:{plain[i - 1]} {plain[i]}", [i - 1, i])
         if i > 1 and not topic and not plain[i - 2].startswith("<") and not plain[i - 1].startswith("<"):
             add(f"w:{plain[i - 2]} {plain[i - 1]} {plain[i]}", [i - 2, i - 1, i])
 

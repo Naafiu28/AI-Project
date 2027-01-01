@@ -62,10 +62,8 @@ class Guardian:
 
         known = [all(self.met[bit >> 3] >> (bit & 7) & 1 for bit in t.met_bits(w["word"])) for w in words]
         share = sum(known) / len(known) if known else 0.0
-        if share < 0.6:
-            verdict = "unsure"  # another language, or words it never met
-        else:
-            verdict = "hurtful" if hurtful >= HURTS else "careful" if hurtful >= CAREFUL else "fine"
+        # "unsure": another language, or words it never met
+        verdict = "unsure" if share < 0.6 else "hurtful" if hurtful >= HURTS else "careful" if hurtful >= CAREFUL else "fine"
 
         # Two words from one piece of text ("don't") are shown as one
         merged: list[dict] = []
@@ -74,14 +72,19 @@ class Guardian:
                 merged[-1]["push"] += amount
             else:
                 merged.append({"text": message[word["start"]:word["end"]], "start": word["start"], "end": word["end"], "push": amount})
-        return Reading(hurtful, verdict, self._about(message), merged, share, bool(DISTRESS.search(message)))
+        return Reading(hurtful, verdict, self.topic(message), merged, share, bool(DISTRESS.search(message)))
 
-    def _about(self, message: str) -> str | None:
+    def topic(self, message: str) -> str | None:
+        """Religion, ethnicity, gender, school, or None."""
         card = self.card["about"]
         names = card["classes"]
         scores = list(card["bias"])
         for index, value in t.about_features(message).items():
             for k in range(len(names)):
                 scores[k] += self.about[index * len(names) + k] * card["scale"] * value
-        best = max(range(len(names)), key=scores.__getitem__)
-        return None if names[best] == "none" else names[best]
+        best = names[max(range(len(names)), key=scores.__getitem__)]
+        if best != "none":
+            return best
+        # The tweets about school are nearly all about bullies, so a quiet school day needs a second look
+        named = [t.TOPIC_OF.get(word["word"]) for word in t.words_of(message)]
+        return next((topic for topic in ("religion", "school") if named.count(topic) > 1), None)

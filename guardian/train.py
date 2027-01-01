@@ -11,7 +11,6 @@ import hashlib
 import json
 import re
 from collections import Counter, defaultdict
-from pathlib import Path
 
 import numpy as np
 import scipy.sparse as sp
@@ -19,7 +18,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 
 from guardian import lessons, text
-from guardian.model import FOLDER
+from guardian.model import FOLDER, Guardian
 
 ROOT = FOLDER.parent
 ABOUT_OF = {"religion": "religion", "ethnicity": "ethnicity", "gender": "gender", "age": "school", "not_cyberbullying": "none", "other_cyberbullying": "none"}
@@ -34,7 +33,7 @@ def plain(tweet: str) -> str:
 
 def read_tweets() -> tuple[list[tuple[str, str, str]], dict]:
     """One row for each different tweet: (text, label, part). Tweets with two labels are left out."""
-    with open(ROOT / "cyberbullying_tweets.csv", newline="", encoding="utf-8") as file:
+    with open(ROOT / "data" / "cyberbullying_tweets.csv", newline="", encoding="utf-8") as file:
         rows = [(row["tweet_text"], row["cyberbullying_type"]) for row in csv.DictReader(file)]
     labels = defaultdict(set)
     for tweet, label in rows:
@@ -159,13 +158,14 @@ def main() -> None:
     old = json.loads((ROOT / "data" / "version3.json").read_text(encoding="utf-8"))["scores"]
     if [sentence for sentence, _ in old] != check_texts:
         raise SystemExit("data/version3.json doesn't belong to data/checks.csv")
-    before, after = np.array([one for _, one in old]), score(check_texts)
-    about_test = table([text.about_features(tweet) for tweet, _, _ in parts["test"]], text.ABOUT_SIZE)
-    guess = np.argmax(about_test @ (a_small * a_scale) + np.array(biases), 1)
+    # The checks are read with the files that were just written, like everyone else will
+    reader = Guardian(FOLDER)
+    before, after = np.array([one for _, one in old]), np.array([reader.read(sentence).hurtful for sentence in check_texts])
+    guess = np.array([names.index(reader.topic(tweet) or "none") for tweet, _, _ in parts["test"]])
     about_truth = np.array([names.index(ABOUT_OF[label]) for _, label, _ in parts["test"]])
 
     marks = {"age": r"bull(y|ies|ied)", "religion": r"muslim|islam", "ethnicity": r"nigg", "gender": r"rape|gay|joke"}
-    words_shown = {"age": "bully, bullies or bullied", "religion": "Muslim or Islam", "ethnicity": "one slur", "gender": "rape, gay or joke"}
+    words_shown = {"age": "bully, bullies or bullied", "religion": "Muslim or Islam", "ethnicity": "one slur", "gender": "one of three words, such as joke"}
     by_label = defaultdict(list)
     for tweet, label, _ in tweets:
         by_label[label].append(plain(tweet))

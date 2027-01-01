@@ -15,10 +15,10 @@ const script = `
 import csv, json, sys
 sys.path.insert(0, ".")
 from guardian import Guardian
-odd = ["", " ", "!!!", "@name https://x.y/z", "u r sooo st*pid!!", "𝐬𝐭𝐮𝐩𝐢𝐝 😀 idiot", "İstanbul’da NOT stupid", "You’re\\nugly", "don't don’t dont can't won't shan't",
+odd = ["", " ", "!!!", "@name https://x.y/z", "u r sooo st*pid!!", "STUPIIIID loooser kiiiilllll youuuu wellll coooool aaaargh lllll ooo eee", "𝐬𝐭𝐮𝐩𝐢𝐝 😀 idiot", "İstanbul’da NOT stupid", "You’re\\nugly", "don't don’t dont can't won't shan't",
        "www.site.com you", "a@b.c you are fine", "1d10t l0ser $tupid", "constructor __proto__ toString", "তুমি কেমন আছো", "x" * 3000, "no no no you are not, never, stupid. You are.", "ß ŉ ﬁne ﬀ"]
 checks = [r["text"] for r in csv.DictReader(open("data/checks.csv", encoding="utf-8"))]
-tweets = [r["tweet_text"] for r in csv.DictReader(open("cyberbullying_tweets.csv", newline="", encoding="utf-8"))][::120]
+tweets = [r["tweet_text"] for r in csv.DictReader(open("data/cyberbullying_tweets.csv", newline="", encoding="utf-8"))][::120]
 g = Guardian()
 print(json.dumps([[t, g.read(t).to_dict()] for t in odd + checks + tweets]))
 `;

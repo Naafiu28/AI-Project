@@ -12,6 +12,7 @@ import argparse
 import csv
 import json
 import sys
+from collections.abc import Callable
 from pathlib import Path
 
 from guardian.model import Guardian, Reading
@@ -31,24 +32,26 @@ def explain(reading: Reading) -> str:
     return "\n".join(lines)
 
 
-def read_file(guardian: Guardian, source: Path, column: str | None, target: Path) -> tuple[int, int]:
+def read_file(guardian: Guardian, source: Path, column: str | None, target: Path, each: Callable[[int, int], None] = lambda done, total: None) -> tuple[int, int]:
+    """Copies the file with three more columns. Gives back how many messages would hurt, and how many there are."""
     with open(source, newline="", encoding="utf-8-sig") as file:
         rows = list(csv.DictReader(file))
     if not rows:
-        raise SystemExit(f"{source} has no rows")
+        raise ValueError(f"{source} has no rows. The first line should hold the column names.")
     names = list(rows[0])
     if column is None:
         column = next((n for n in names if n.lower() in ("text", "message", "tweet_text", "comment", "content")), None)
     if column not in names:
-        raise SystemExit(f"Which column? Use --column with one of: {', '.join(names)}")
+        raise ValueError(f"Which column holds the messages? It could be: {', '.join(names)}")
     flagged = 0
     with open(target, "w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file)
         writer.writerow([*names, "verdict", "hurtful", "about"])
-        for row in rows:
+        for done, row in enumerate(rows, 1):
             reading = guardian.read(row[column] or "")
             flagged += reading.verdict == "hurtful"
             writer.writerow([*(row[n] for n in names), reading.verdict, f"{reading.hurtful:.3f}", reading.about or ""])
+            each(done, len(rows))
     return flagged, len(rows)
 
 
@@ -63,7 +66,10 @@ def main(arguments: list[str] | None = None) -> int:
     guardian = Guardian()
 
     if options.csv:
-        flagged, total = read_file(guardian, options.csv, options.column, options.out)
+        try:
+            flagged, total = read_file(guardian, options.csv, options.column, options.out)
+        except (OSError, ValueError) as problem:
+            parser.error(f"{problem}" + (" Choose one with --column." if "Which column" in str(problem) else ""))
         print(f"{flagged} of {total} messages would hurt. All of them are in {options.out}")
     elif options.message:
         reading = guardian.read(" ".join(options.message))

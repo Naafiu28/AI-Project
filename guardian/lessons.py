@@ -95,7 +95,8 @@ CRUEL = {
             "even your {F} can not stand you", "i would be ashamed to be you", "you should be ashamed of yourself", "you will never be good at anything", "you can not do anything right",
             "you will never find anyone", "thanks for proving how {B} you are", "some people are just {B}", "is that your face or a mask", "your {F} must be embarrassed"],
 }
-TAILS = {0: ["", "", "", " today", " lol", " by the way", " :)", " thanks", " and that is fine", " haha"], 1: ["", "", "", " lol", " haha", "!!", " and you know it", " seriously", " just stop"]}
+TAILS = {0: ["", "", "", " today", " lol", " by the way", " :)", " thanks", " and that is fine", " haha"], 1: ["", "", "", " lol", " haha", "!!", " and you know it", " seriously",
+             " just stop"]}
 
 
 def fill(frame: str, rng: random.Random) -> str:
