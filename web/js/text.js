@@ -42,6 +42,12 @@ const WHOLE = { 'ca not': 'can not', 'wo not': 'will not', 'sha not': 'shall not
 const has = (object, key) => Object.hasOwn(object, key);
 const count = (string) => [...string].length;
 
+// "stupiiiid" is "stupid" and "gooood" is "good"
+const unstretched = (word) => word.replace(/(.)\1{2,}/g, (run, letter, at) => {
+  const twice = ('eo'.includes(letter) && at + run.length < word.length) || (letter === 'l' && at > 0 && 'aeiu'.includes(word[at - 1]));
+  return twice ? letter + letter : letter;
+});
+
 export function wordsOf(text) {
   let low = text.normalize('NFKC').toLowerCase();
   if (count(low) !== count(text)) low = count(text.toLowerCase()) === count(text) ? text.toLowerCase() : low;
@@ -56,7 +62,8 @@ export function wordsOf(text) {
     if (!raw) continue;
     if (/[.,;:?!\n]/.test(low.slice(lastEnd, start))) denied = 0;
     const end = lastEnd = start + raw.length;
-    let plain = [...raw].map((ch) => (has(LOOKALIKE, ch) ? LOOKALIKE[ch] : ch)).join('').replace(/(.)\1{2,}/g, '$1$1');
+    let plain = [...raw].map((ch) => (has(LOOKALIKE, ch) ? LOOKALIKE[ch] : ch)).join('');
+    plain = unstretched(plain);
     for (const [ending, full] of ENDINGS) {
       if (plain.endsWith(ending)) { plain = plain.slice(0, -ending.length) + full; break; }
     }

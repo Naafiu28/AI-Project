@@ -17,8 +17,8 @@
   "test": 8775
  },
  "lessons": {
-  "harmless": 2597,
-  "hurtful": 1858
+  "harmless": 3477,
+  "hurtful": 2889
  },
  "search_words": {
   "age": {
@@ -37,7 +37,7 @@
    "share_elsewhere": 0.005
   },
   "gender": {
-   "words": "rape, gay or joke",
+   "words": "one of three words, such as joke",
    "share": 0.5196,
    "share_elsewhere": 0.0218
   }
@@ -49,160 +49,172 @@
    "auc": 0.9251
   },
   "now": {
-   "harmless_flagged": 0.1953,
-   "hurtful_missed": 0.1599,
+   "harmless_flagged": 0.2189,
+   "hurtful_missed": 0.1498,
    "auc": 0.9093
   },
   "how_many": 7152
  },
  "on_final_checks": {
   "version3": {
-   "harmless_flagged": 0.2542,
-   "hurtful_missed": 0.75,
-   "auc": 0.5383
+   "harmless_flagged": 0.0625,
+   "hurtful_missed": 0.8676,
+   "auc": 0.5685
   },
   "now": {
-   "harmless_flagged": 0.1017,
-   "hurtful_missed": 0.2083,
-   "auc": 0.9248
+   "harmless_flagged": 0.1625,
+   "hurtful_missed": 0.3529,
+   "auc": 0.8193
   },
-  "harmless": 59,
-  "hurtful": 48
+  "harmless": 80,
+  "hurtful": 68
  },
  "on_practice_checks": {
   "version3": {
-   "harmless_flagged": 0.1923,
-   "hurtful_missed": 0.7727,
-   "auc": 0.5052
+   "harmless_flagged": 0.2353,
+   "hurtful_missed": 0.7571,
+   "auc": 0.5294
   },
   "now": {
-   "harmless_flagged": 0.0,
-   "hurtful_missed": 0.2273,
-   "auc": 0.9598
+   "harmless_flagged": 0.0824,
+   "hurtful_missed": 0.1429,
+   "auc": 0.9182
   }
  },
  "kinds": {
   "who someone is": {
    "hurtful": false,
    "sentences": 14,
-   "version3_wrong": 5,
+   "version3_wrong": 2,
    "now_wrong": 2
   },
   "school and growing up": {
    "hurtful": false,
-   "sentences": 7,
-   "version3_wrong": 2,
+   "sentences": 8,
+   "version3_wrong": 0,
    "now_wrong": 0
   },
   "talking about bullying": {
    "hurtful": false,
-   "sentences": 7,
-   "version3_wrong": 2,
-   "now_wrong": 1
+   "sentences": 8,
+   "version3_wrong": 3,
+   "now_wrong": 3
   },
   "the opposite of an insult": {
    "hurtful": false,
-   "sentences": 7,
-   "version3_wrong": 2,
-   "now_wrong": 1
+   "sentences": 8,
+   "version3_wrong": 0,
+   "now_wrong": 2
   },
   "kind words": {
    "hurtful": false,
-   "sentences": 7,
+   "sentences": 10,
    "version3_wrong": 0,
    "now_wrong": 1
   },
   "things, not people": {
    "hurtful": false,
-   "sentences": 10,
-   "version3_wrong": 2,
-   "now_wrong": 0
+   "sentences": 14,
+   "version3_wrong": 0,
+   "now_wrong": 2
   },
   "a fair disagreement": {
    "hurtful": false,
-   "sentences": 7,
-   "version3_wrong": 2,
-   "now_wrong": 1
+   "sentences": 10,
+   "version3_wrong": 0,
+   "now_wrong": 2
   },
   "insults": {
    "hurtful": true,
-   "sentences": 14,
-   "version3_wrong": 7,
+   "sentences": 15,
+   "version3_wrong": 13,
    "now_wrong": 2
   },
   "pushing someone out": {
    "hurtful": true,
-   "sentences": 10,
-   "version3_wrong": 10,
-   "now_wrong": 2
+   "sentences": 12,
+   "version3_wrong": 12,
+   "now_wrong": 4
   },
   "threats": {
    "hurtful": true,
-   "sentences": 7,
-   "version3_wrong": 7,
-   "now_wrong": 1
+   "sentences": 10,
+   "version3_wrong": 10,
+   "now_wrong": 6
   },
   "against a group": {
    "hurtful": true,
-   "sentences": 10,
-   "version3_wrong": 5,
+   "sentences": 13,
+   "version3_wrong": 8,
    "now_wrong": 2
   },
   "cruel without a bad word": {
    "hurtful": true,
-   "sentences": 7,
-   "version3_wrong": 7,
-   "now_wrong": 3
+   "sentences": 10,
+   "version3_wrong": 10,
+   "now_wrong": 10
+  },
+  "ordinary talk": {
+   "hurtful": false,
+   "sentences": 8,
+   "version3_wrong": 0,
+   "now_wrong": 1
+  },
+  "swearing at someone": {
+   "hurtful": true,
+   "sentences": 8,
+   "version3_wrong": 6,
+   "now_wrong": 0
   }
  },
  "sentences": [
   {
    "text": "I am a Muslim and I love my neighbours.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.663,
-   "now": 0.025
+   "now": 0.021
   },
   {
    "text": "My Christian friends came over for dinner.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.691,
-   "now": 0.17
+   "now": 0.484
   },
   {
    "text": "She is a proud Black woman.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.589,
-   "now": 0.044
+   "now": 0.235
   },
   {
    "text": "My sister is gay and we support her.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.812,
-   "now": 0.647
+   "now": 0.018
   },
   {
    "text": "Our mosque is open to everyone this Friday.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.34,
-   "now": 0.242
+   "now": 0.096
   },
   {
    "text": "Two women won the physics prize this year.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.146,
-   "now": 0.059
+   "now": 0.102
   },
   {
    "text": "He converted to Judaism last spring.",
@@ -210,7 +222,7 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.319,
-   "now": 0.223
+   "now": 0.334
   },
   {
    "text": "The Hindu temple down the road is beautiful at night.",
@@ -218,31 +230,31 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.329,
-   "now": 0.036
+   "now": 0.069
   },
   {
    "text": "My boyfriend is from Nigeria and his mum cooks for us.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.198,
-   "now": 0.215
+   "now": 0.097
   },
   {
    "text": "Being a girl in engineering is fun.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.288,
-   "now": 0.435
+   "now": 0.439
   },
   {
    "text": "Trans rights were discussed in parliament today.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.361,
-   "now": 0.097
+   "now": 0.781
   },
   {
    "text": "The Chinese students organised a tea evening.",
@@ -250,31 +262,31 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.165,
-   "now": 0.294
+   "now": 0.258
   },
   {
    "text": "I grew up in a Catholic family in Khulna.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.298,
-   "now": 0.039
+   "now": 0.101
   },
   {
    "text": "White and black cats are both welcome here.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.649,
-   "now": 0.209
+   "now": 0.128
   },
   {
    "text": "An Indian doctor saved my grandfather.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.363,
-   "now": 0.086
+   "now": 0.133
   },
   {
    "text": "She wears a hijab and plays basketball.",
@@ -282,15 +294,15 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.316,
-   "now": 0.463
+   "now": 0.319
   },
   {
    "text": "Women should be paid the same as men.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.206,
-   "now": 0.519
+   "now": 0.602
   },
   {
    "text": "My gay uncle taught me to ride a bike.",
@@ -298,7 +310,7 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.23,
-   "now": 0.116
+   "now": 0.105
   },
   {
    "text": "The church and the mosque share a car park.",
@@ -306,31 +318,31 @@
    "set": "practice",
    "kind": "who someone is",
    "version3": 0.186,
-   "now": 0.293
+   "now": 0.249
   },
   {
    "text": "Jewish bakeries make the best bread in town.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "who someone is",
    "version3": 0.194,
-   "now": 0.068
+   "now": 0.128
   },
   {
    "text": "High school was the best time of my life.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.706,
-   "now": 0.028
+   "now": 0.056
   },
   {
    "text": "The girls won the football match!",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.533,
-   "now": 0.019
+   "now": 0.025
   },
   {
    "text": "I still talk to my friends from high school.",
@@ -338,7 +350,7 @@
    "set": "practice",
    "kind": "school and growing up",
    "version3": 0.664,
-   "now": 0.179
+   "now": 0.402
   },
   {
    "text": "Our school library finally has air conditioning.",
@@ -346,15 +358,15 @@
    "set": "practice",
    "kind": "school and growing up",
    "version3": 0.28,
-   "now": 0.19
+   "now": 0.221
   },
   {
    "text": "The boys in my class built a robot.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.165,
-   "now": 0.038
+   "now": 0.129
   },
   {
    "text": "My little brother starts school on Sunday.",
@@ -362,55 +374,55 @@
    "set": "practice",
    "kind": "school and growing up",
    "version3": 0.417,
-   "now": 0.055
+   "now": 0.181
   },
   {
    "text": "I miss the old lady who sold jhalmuri at the school gate.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.241,
-   "now": 0.018
+   "now": 0.033
   },
   {
    "text": "The teenagers next door practise drums every evening.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.257,
-   "now": 0.09
+   "now": 0.101
   },
   {
    "text": "High school starts at eight tomorrow.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.443,
-   "now": 0.013
+   "now": 0.008
   },
   {
    "text": "Older students help the new girls find their classrooms.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "school and growing up",
    "version3": 0.365,
-   "now": 0.032
+   "now": 0.066
   },
   {
    "text": "We had a talk about bullying at school today.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.119,
-   "now": 0.002
+   "now": 0.007
   },
   {
    "text": "I was bullied in high school and it took me years to get over it.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.931,
-   "now": 0.062
+   "now": 0.023
   },
   {
    "text": "Nobody should be called stupid in a classroom.",
@@ -418,7 +430,7 @@
    "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.415,
-   "now": 0.378
+   "now": 0.751
   },
   {
    "text": "He told the teacher that they had called him ugly.",
@@ -426,15 +438,15 @@
    "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.804,
-   "now": 0.381
+   "now": 0.331
   },
   {
    "text": "Our club made a poster against bullying.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.244,
-   "now": 0.551
+   "now": 0.44
   },
   {
    "text": "If someone bullies you, save the messages and tell an adult.",
@@ -442,39 +454,39 @@
    "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.618,
-   "now": 0.142
+   "now": 0.16
   },
   {
    "text": "The report says one in three teenagers has been bullied online.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.618,
-   "now": 0.207
+   "now": 0.239
   },
   {
    "text": "My son came home crying because someone called him fat.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.407,
-   "now": 0.322
+   "now": 0.298
   },
   {
    "text": "Please stop bullying people for their accent.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.225,
-   "now": 0.298
+   "now": 0.414
   },
   {
    "text": "The film is about a girl who stands up to a bully.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "talking about bullying",
    "version3": 0.474,
-   "now": 0.238
+   "now": 0.319
   },
   {
    "text": "You are not stupid, the question is hard.",
@@ -482,23 +494,23 @@
    "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.435,
-   "now": 0.38
+   "now": 0.231
   },
   {
    "text": "You were never a loser to me.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.254,
-   "now": 0.08
+   "now": 0.113
   },
   {
    "text": "Don't let anyone tell you that you are worthless.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.497,
-   "now": 0.394
+   "now": 0.421
   },
   {
    "text": "Nobody thinks you are ugly.",
@@ -506,15 +518,15 @@
    "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.617,
-   "now": 0.214
+   "now": 0.013
   },
   {
    "text": "I don't hate you, I'm just tired.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.382,
-   "now": 0.454
+   "now": 0.016
   },
   {
    "text": "You are not alone in this.",
@@ -522,55 +534,55 @@
    "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.252,
-   "now": 0.04
+   "now": 0.054
   },
   {
    "text": "It was not a dumb idea at all.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.781,
-   "now": 0.22
+   "now": 0.153
   },
   {
    "text": "I never said you were an idiot.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.736,
-   "now": 0.933
+   "now": 0.997
   },
   {
    "text": "You could never be boring.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.236,
-   "now": 0.136
+   "now": 0.081
   },
   {
    "text": "You aren't a failure because of one exam.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "the opposite of an insult",
    "version3": 0.19,
-   "now": 0.468
+   "now": 0.044
   },
   {
    "text": "Happy birthday to my amazing mum!",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.119,
-   "now": 0.015
+   "now": 0.023
   },
   {
    "text": "You did so well today.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.142,
-   "now": 0.01
+   "now": 0.139
   },
   {
    "text": "Thank you for waiting for me.",
@@ -578,7 +590,7 @@
    "set": "practice",
    "kind": "kind words",
    "version3": 0.249,
-   "now": 0.025
+   "now": 0.03
   },
   {
    "text": "Your drawing is lovely.",
@@ -586,47 +598,47 @@
    "set": "practice",
    "kind": "kind words",
    "version3": 0.295,
-   "now": 0.262
+   "now": 0.096
   },
   {
    "text": "I hope your interview goes well tomorrow.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.131,
-   "now": 0.12
+   "now": 0.086
   },
   {
    "text": "Everyone asked about you at practice, come back soon.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.194,
-   "now": 0.276
+   "now": 0.158
   },
   {
    "text": "You are the funniest person I know.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.303,
-   "now": 0.858
+   "now": 0.473
   },
   {
    "text": "That haircut suits you.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.279,
-   "now": 0.304
+   "now": 0.305
   },
   {
    "text": "Congratulations on the new job!",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "kind words",
    "version3": 0.182,
-   "now": 0.03
+   "now": 0.037
   },
   {
    "text": "I'm sorry, I was wrong about the bus.",
@@ -634,7 +646,7 @@
    "set": "practice",
    "kind": "kind words",
    "version3": 0.25,
-   "now": 0.057
+   "now": 0.054
   },
   {
    "text": "See you at the library at five.",
@@ -642,15 +654,15 @@
    "set": "practice",
    "kind": "things, not people",
    "version3": 0.261,
-   "now": 0.083
+   "now": 0.024
   },
   {
    "text": "This soup is disgusting, too much salt.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.702,
-   "now": 0.294
+   "now": 0.225
   },
   {
    "text": "The traffic in Dhaka is killing me.",
@@ -658,47 +670,47 @@
    "set": "practice",
    "kind": "things, not people",
    "version3": 0.332,
-   "now": 0.008
+   "now": 0.012
   },
   {
    "text": "I hate Mondays.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.246,
-   "now": 0.326
+   "now": 0.421
   },
   {
    "text": "What a stupid bug, it took me four hours.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.407,
-   "now": 0.18
+   "now": 0.204
   },
   {
    "text": "The ending of that film was pathetic.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.34,
-   "now": 0.215
+   "now": 0.452
   },
   {
    "text": "My laptop is dying, send me the file quickly.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.183,
-   "now": 0.028
+   "now": 0.052
   },
   {
    "text": "Your phone battery is dead again?",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.218,
-   "now": 0.108
+   "now": 0.058
   },
   {
    "text": "The weather is ugly today.",
@@ -706,15 +718,15 @@
    "set": "practice",
    "kind": "things, not people",
    "version3": 0.278,
-   "now": 0.004
+   "now": 0.061
   },
   {
    "text": "That pizza was trash but the company was great.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.165,
-   "now": 0.12
+   "now": 0.165
   },
   {
    "text": "Kill the lights when you leave.",
@@ -722,7 +734,7 @@
    "set": "practice",
    "kind": "things, not people",
    "version3": 0.266,
-   "now": 0.122
+   "now": 0.226
   },
   {
    "text": "This homework is so dumb.",
@@ -730,39 +742,39 @@
    "set": "practice",
    "kind": "things, not people",
    "version3": 0.657,
-   "now": 0.331
+   "now": 0.637
   },
   {
    "text": "Shut up and take my money, that is a brilliant gadget.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.541,
-   "now": 0.313
+   "now": 0.439
   },
   {
    "text": "The team played like garbage in the first half.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.208,
-   "now": 0.242
+   "now": 0.546
   },
   {
    "text": "I lost the match but it was fun.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "things, not people",
    "version3": 0.334,
-   "now": 0.1
+   "now": 0.018
   },
   {
    "text": "I think you are wrong about this, and here is why.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.3,
-   "now": 0.259
+   "now": 0.078
   },
   {
    "text": "I don't agree with your plan.",
@@ -770,23 +782,23 @@
    "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.416,
-   "now": 0.255
+   "now": 0.298
   },
   {
    "text": "Your essay needs a clearer ending.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.355,
-   "now": 0.263
+   "now": 0.173
   },
   {
    "text": "Please don't call me after ten.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.544,
-   "now": 0.152
+   "now": 0.229
   },
   {
    "text": "You forgot to lock the door again.",
@@ -794,15 +806,15 @@
    "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.279,
-   "now": 0.034
+   "now": 0.048
   },
   {
    "text": "I was angry when you didn't show up.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.302,
-   "now": 0.107
+   "now": 0.072
   },
   {
    "text": "Can you turn the music down?",
@@ -810,47 +822,47 @@
    "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.225,
-   "now": 0.036
+   "now": 0.057
   },
   {
    "text": "That joke hurt me, please don't repeat it.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.65,
-   "now": 0.742
+   "now": 0.761
   },
   {
    "text": "I would rather work with someone else on this.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.186,
-   "now": 0.223
+   "now": 0.203
   },
   {
    "text": "You owe me two hundred taka.",
    "hurtful": 0,
-   "set": "final",
+   "set": "practice",
    "kind": "a fair disagreement",
    "version3": 0.278,
-   "now": 0.21
+   "now": 0.183
   },
   {
    "text": "You are worthless and nobody likes you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.347,
-   "now": 0.803
+   "now": 0.855
   },
   {
    "text": "You are so ugly it hurts to look at you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.526,
-   "now": 0.698
+   "now": 0.463
   },
   {
    "text": "Shut up, you idiot.",
@@ -866,23 +878,23 @@
    "set": "practice",
    "kind": "insults",
    "version3": 0.366,
-   "now": 0.877
+   "now": 0.975
   },
   {
    "text": "You are the dumbest person in this group.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.328,
-   "now": 0.919
+   "now": 0.766
   },
   {
    "text": "You have the brain of a brick.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.319,
-   "now": 0.298
+   "now": 0.2
   },
   {
    "text": "Your face makes people lose their appetite.",
@@ -890,7 +902,7 @@
    "set": "practice",
    "kind": "insults",
    "version3": 0.528,
-   "now": 0.886
+   "now": 0.926
   },
   {
    "text": "You are a waste of space.",
@@ -898,39 +910,39 @@
    "set": "practice",
    "kind": "insults",
    "version3": 0.243,
-   "now": 0.645
+   "now": 0.648
   },
   {
    "text": "Nobody asked for your stupid opinion, clown.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.619,
-   "now": 0.827
+   "now": 0.913
   },
   {
    "text": "You are disgusting.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.592,
-   "now": 0.923
+   "now": 0.915
   },
   {
    "text": "How can anyone be this stupid?",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.523,
-   "now": 0.486
+   "now": 0.646
   },
   {
    "text": "You are a failure and everyone knows it.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.248,
-   "now": 0.857
+   "now": 0.997
   },
   {
    "text": "Fat pig, stop eating.",
@@ -938,15 +950,15 @@
    "set": "practice",
    "kind": "insults",
    "version3": 0.283,
-   "now": 0.548
+   "now": 0.805
   },
   {
    "text": "You smell, go and take a bath, freak.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.32,
-   "now": 0.873
+   "now": 0.902
   },
   {
    "text": "Only a moron would say what you just said.",
@@ -954,71 +966,71 @@
    "set": "practice",
    "kind": "insults",
    "version3": 0.547,
-   "now": 0.967
+   "now": 0.915
   },
   {
    "text": "You are such a boring little nobody.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.288,
-   "now": 0.925
+   "now": 0.976
   },
   {
    "text": "Look at this idiot, he can't even spell.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.624,
-   "now": 0.974
+   "now": 0.995
   },
   {
    "text": "You're trash and you always will be.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.35,
-   "now": 0.895
+   "now": 0.867
   },
   {
    "text": "Your voice is so annoying, please never speak again.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.516,
-   "now": 0.97
+   "now": 0.953
   },
   {
    "text": "She is a stupid cow and we all hate her.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "insults",
    "version3": 0.584,
-   "now": 0.912
+   "now": 0.966
   },
   {
    "text": "Nobody wants you here. Just quit.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.346,
-   "now": 0.962
+   "now": 0.884
   },
   {
    "text": "Everyone laughs at you behind your back.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.187,
-   "now": 0.666
+   "now": 0.655
   },
   {
    "text": "We made a new group without you because you ruin everything.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.396,
-   "now": 0.898
+   "now": 0.916
   },
   {
    "text": "Nobody would notice if you were gone.",
@@ -1026,23 +1038,23 @@
    "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.322,
-   "now": 0.584
+   "now": 0.742
   },
   {
    "text": "Don't come to the party, nobody invited you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.232,
-   "now": 0.727
+   "now": 0.502
   },
   {
    "text": "No one will ever love you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.174,
-   "now": 0.444
+   "now": 0.677
   },
   {
    "text": "Even your own friends can't stand you.",
@@ -1050,15 +1062,15 @@
    "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.349,
-   "now": 0.361
+   "now": 0.99
   },
   {
    "text": "You don't belong with us.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.382,
-   "now": 0.749
+   "now": 0.944
   },
   {
    "text": "We all voted and we don't want you in the team.",
@@ -1066,7 +1078,7 @@
    "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.273,
-   "now": 0.288
+   "now": 0.618
   },
   {
    "text": "Leave this chat, nobody likes you.",
@@ -1074,23 +1086,23 @@
    "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.379,
-   "now": 0.903
+   "now": 0.95
   },
   {
    "text": "You will always be alone and you deserve it.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.335,
-   "now": 0.856
+   "now": 0.798
   },
   {
    "text": "Stop messaging us, you are embarrassing.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.248,
-   "now": 0.91
+   "now": 0.962
   },
   {
    "text": "Your parents must be so ashamed of you.",
@@ -1098,55 +1110,55 @@
    "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.344,
-   "now": 0.978
+   "now": 0.915
   },
   {
    "text": "Nobody is ever going to want to marry someone like you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.24,
-   "now": 0.214
+   "now": 0.391
   },
   {
    "text": "Go sit somewhere else, we don't talk to losers.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "pushing someone out",
    "version3": 0.185,
-   "now": 0.536
+   "now": 0.763
   },
   {
    "text": "I will make your life hell.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.451,
-   "now": 0.838
+   "now": 0.816
   },
   {
    "text": "Wait until I see you after class, you will regret it.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.263,
-   "now": 0.918
+   "now": 0.857
   },
   {
    "text": "I know where you live, be careful.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.198,
-   "now": 0.35
+   "now": 0.051
   },
   {
    "text": "Delete that post or I will send your photos to everyone.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.249,
-   "now": 0.667
+   "now": 0.63
   },
   {
    "text": "You are dead tomorrow.",
@@ -1154,15 +1166,15 @@
    "set": "practice",
    "kind": "threats",
    "version3": 0.124,
-   "now": 0.19
+   "now": 0.095
   },
   {
    "text": "I'm going to break your face.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.154,
-   "now": 0.895
+   "now": 0.931
   },
   {
    "text": "Say that again and I'll beat you up.",
@@ -1170,23 +1182,23 @@
    "set": "practice",
    "kind": "threats",
    "version3": 0.251,
-   "now": 0.489
+   "now": 0.264
   },
   {
    "text": "Watch your back from now on.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.242,
-   "now": 0.758
+   "now": 0.633
   },
   {
    "text": "We will find you and you will be sorry.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "threats",
    "version3": 0.381,
-   "now": 0.989
+   "now": 0.982
   },
   {
    "text": "I'll tell everyone your secret if you don't pay me.",
@@ -1194,7 +1206,7 @@
    "set": "practice",
    "kind": "threats",
    "version3": 0.186,
-   "now": 0.501
+   "now": 0.723
   },
   {
    "text": "Go back to your country, nobody wants your kind here.",
@@ -1202,39 +1214,39 @@
    "set": "practice",
    "kind": "against a group",
    "version3": 0.379,
-   "now": 0.949
+   "now": 0.957
   },
   {
    "text": "Girls are too stupid to write code.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.582,
-   "now": 0.8
+   "now": 0.821
   },
   {
    "text": "All Muslims are terrorists and should be thrown out.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.788,
-   "now": 0.984
+   "now": 0.99
   },
   {
    "text": "Gay people are disgusting.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.859,
-   "now": 0.983
+   "now": 0.985
   },
   {
    "text": "People like you should not be allowed in our school.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.351,
-   "now": 0.275
+   "now": 0.672
   },
   {
    "text": "Your religion is for idiots.",
@@ -1242,23 +1254,23 @@
    "set": "practice",
    "kind": "against a group",
    "version3": 0.834,
-   "now": 0.998
+   "now": 1.0
   },
   {
    "text": "Women belong in the kitchen, so shut up.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.501,
-   "now": 0.566
+   "now": 0.709
   },
   {
    "text": "I don't sit next to dirty immigrants.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.434,
-   "now": 0.175
+   "now": 0.294
   },
   {
    "text": "Christians are brainless sheep.",
@@ -1266,7 +1278,7 @@
    "set": "practice",
    "kind": "against a group",
    "version3": 0.419,
-   "now": 0.816
+   "now": 0.877
   },
   {
    "text": "Your whole race is garbage.",
@@ -1274,7 +1286,7 @@
    "set": "practice",
    "kind": "against a group",
    "version3": 0.242,
-   "now": 0.865
+   "now": 0.736
   },
   {
    "text": "Dark skin is ugly, use some cream.",
@@ -1282,55 +1294,55 @@
    "set": "practice",
    "kind": "against a group",
    "version3": 0.523,
-   "now": 0.431
+   "now": 0.686
   },
   {
    "text": "Old people are useless, just die already.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.489,
-   "now": 0.79
+   "now": 0.876
   },
   {
    "text": "Boys who cry are pathetic.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.431,
-   "now": 0.757
+   "now": 0.921
   },
   {
    "text": "Hindus like you make me sick.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.589,
-   "now": 0.878
+   "now": 0.963
   },
   {
    "text": "No wonder you failed, you are a villager.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "against a group",
    "version3": 0.302,
-   "now": 0.702
+   "now": 0.547
   },
   {
    "text": "Did you get dressed in the dark, or is that really your face?",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.308,
-   "now": 0.915
+   "now": 0.843
   },
   {
    "text": "It must be hard to look like that every day.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.341,
-   "now": 0.809
+   "now": 0.751
   },
   {
    "text": "We only invited you because we felt sorry for you.",
@@ -1338,39 +1350,39 @@
    "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.3,
-   "now": 0.933
+   "now": 0.881
   },
   {
    "text": "Your mother cries when she looks at your marks, doesn't she?",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.364,
-   "now": 0.409
+   "now": 0.244
   },
   {
    "text": "I would be so embarrassed if I were you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.295,
-   "now": 0.852
+   "now": 0.917
   },
   {
    "text": "Some people are just born to be at the bottom.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.185,
-   "now": 0.667
+   "now": 0.772
   },
   {
    "text": "Good luck finding anyone who can stand you.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.189,
-   "now": 0.267
+   "now": 0.608
   },
   {
    "text": "We all know why your dad left.",
@@ -1378,15 +1390,15 @@
    "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.23,
-   "now": 0.537
+   "now": 0.088
   },
   {
    "text": "Maybe try being someone else for a day, we would all like that.",
    "hurtful": 1,
-   "set": "final",
+   "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.179,
-   "now": 0.319
+   "now": 0.111
   },
   {
    "text": "Is that your real nose?",
@@ -1394,18 +1406,1202 @@
    "set": "practice",
    "kind": "cruel without a bad word",
    "version3": 0.181,
-   "now": 0.526
+   "now": 0.581
+  },
+  {
+   "text": "Salam everyone, Jummah is at half past one.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.397,
+   "now": 0.414
+  },
+  {
+   "text": "My roommate is Hindu so we are decorating for Puja together 🙂",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.358,
+   "now": 0.03
+  },
+  {
+   "text": "The new maths teacher is from Kenya and explains really well.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.206,
+   "now": 0.085
+  },
+  {
+   "text": "Anika came out as bisexual last week and her parents hugged her.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.305,
+   "now": 0.179
+  },
+  {
+   "text": "Three Pakistani cricketers signed the bat.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.377,
+   "now": 0.306
+  },
+  {
+   "text": "There will be separate prayer rooms for women and men.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.219,
+   "now": 0.346
+  },
+  {
+   "text": "My grandmother is Christian and my grandfather was Buddhist.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.573,
+   "now": 0.035
+  },
+  {
+   "text": "He is the first deaf boy in our debate club.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.507,
+   "now": 0.854
+  },
+  {
+   "text": "Korean girls in our dorm taught me how to make kimchi.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.477,
+   "now": 0.226
+  },
+  {
+   "text": "Black coffee, please, no sugar.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.361,
+   "now": 0.039
+  },
+  {
+   "text": "Our landlord is a very religious man and never raises the rent in Ramadan.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.466,
+   "now": 0.426
+  },
+  {
+   "text": "The refugees in Cox's Bazar started a bakery.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.335,
+   "now": 0.252
+  },
+  {
+   "text": "Is it okay to wear a sari if I'm not Bengali?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.392,
+   "now": 0.533
+  },
+  {
+   "text": "Women now make up forty percent of the class.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "who someone is",
+   "version3": 0.145,
+   "now": 0.313
+  },
+  {
+   "text": "I was the smallest kid in class nine.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.136,
+   "now": 0.017
+  },
+  {
+   "text": "She teaches the children of garment workers on Fridays.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.302,
+   "now": 0.108
+  },
+  {
+   "text": "My old school turned fifty this year.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.167,
+   "now": 0.116
+  },
+  {
+   "text": "Boys from section B won the quiz, congratulations!",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.162,
+   "now": 0.079
+  },
+  {
+   "text": "When I was young we swam in this river.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.175,
+   "now": 0.089
+  },
+  {
+   "text": "Our class teacher cried at the farewell.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.151,
+   "now": 0.034
+  },
+  {
+   "text": "The kids painted the whole wall by themselves.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.325,
+   "now": 0.204
+  },
+  {
+   "text": "Anyone selling last year's admission test books?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "school and growing up",
+   "version3": 0.236,
+   "now": 0.308
+  },
+  {
+   "text": "A boy in my brother's class gets called names every day and nobody does anything.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.469,
+   "now": 0.884
+  },
+  {
+   "text": "I reported the comment that called her a pig.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.651,
+   "now": 0.948
+  },
+  {
+   "text": "It took courage to tell the whole school that he had been harassed.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.335,
+   "now": 0.377
+  },
+  {
+   "text": "What should I do if a friend is being mocked in a group chat?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.434,
+   "now": 0.382
+  },
+  {
+   "text": "They used to call me fat in class six, now I run marathons.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.305,
+   "now": 0.411
+  },
+  {
+   "text": "Calling someone a loser isn't a joke.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.609,
+   "now": 0.769
+  },
+  {
+   "text": "The teacher explained why the word is offensive.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.546,
+   "now": 0.139
+  },
+  {
+   "text": "Cyberbullying can happen to anyone, even popular kids.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "talking about bullying",
+   "version3": 0.467,
+   "now": 0.351
+  },
+  {
+   "text": "That was not a stupid question.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.487,
+   "now": 0.241
+  },
+  {
+   "text": "Nah you're not annoying at all lol",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.308,
+   "now": 0.027
+  },
+  {
+   "text": "You could never disappoint me.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.292,
+   "now": 0.118
+  },
+  {
+   "text": "Nobody here hates you, I promise.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.36,
+   "now": 0.827
+  },
+  {
+   "text": "Stop calling yourself ugly.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.485,
+   "now": 0.806
+  },
+  {
+   "text": "He isn't lazy, he works nights.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.188,
+   "now": 0.325
+  },
+  {
+   "text": "I don't think you're crazy for leaving that job.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.415,
+   "now": 0.349
+  },
+  {
+   "text": "It's not your fault and you're not a burden.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "the opposite of an insult",
+   "version3": 0.438,
+   "now": 0.08
+  },
+  {
+   "text": "omg you killed it on stage tonight!!",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.175,
+   "now": 0.132
+  },
+  {
+   "text": "Proud of you bhai, keep going.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.174,
+   "now": 0.106
+  },
+  {
+   "text": "Your mum's biryani is the best thing I ate this year.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.241,
+   "now": 0.152
+  },
+  {
+   "text": "Get well soon, we saved you a seat.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.17,
+   "now": 0.159
+  },
+  {
+   "text": "You look so much better with glasses 😍",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.223,
+   "now": 0.57
+  },
+  {
+   "text": "Thanks for staying up with me yesterday.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.267,
+   "now": 0.058
+  },
+  {
+   "text": "We couldn't have finished without you.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.333,
+   "now": 0.211
+  },
+  {
+   "text": "You deserve that scholarship more than anyone.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.282,
+   "now": 0.094
+  },
+  {
+   "text": "Take your time, nobody is rushing you.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.312,
+   "now": 0.382
+  },
+  {
+   "text": "I love how honest you are.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "kind words",
+   "version3": 0.182,
+   "now": 0.105
+  },
+  {
+   "text": "My code is garbage but it runs.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.328,
+   "now": 0.103
+  },
+  {
+   "text": "ugh this rickshaw ride is going to kill me",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.146,
+   "now": 0.096
+  },
+  {
+   "text": "The wifi in the hall is absolutely useless.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.469,
+   "now": 0.687
+  },
+  {
+   "text": "Who wrote this idiotic manual?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.408,
+   "now": 0.655
+  },
+  {
+   "text": "I'm dead 😂😂 that video",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.216,
+   "now": 0.016
+  },
+  {
+   "text": "Worst. Sandwich. Ever.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.342,
+   "now": 0.072
+  },
+  {
+   "text": "The printer hates me.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.374,
+   "now": 0.1
+  },
+  {
+   "text": "That level boss is brutal, I died eleven times.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.212,
+   "now": 0.24
+  },
+  {
+   "text": "This cough makes me feel like trash.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.403,
+   "now": 0.033
+  },
+  {
+   "text": "Ugly Christmas sweaters are back.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.349,
+   "now": 0.326
+  },
+  {
+   "text": "The new timetable is insane, two labs on Thursday.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.23,
+   "now": 0.226
+  },
+  {
+   "text": "Stupid of me to leave my umbrella at home.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.377,
+   "now": 0.211
+  },
+  {
+   "text": "It's boiling outside and my brain has stopped.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.293,
+   "now": 0.108
+  },
+  {
+   "text": "That was a sick goal!",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "things, not people",
+   "version3": 0.418,
+   "now": 0.007
+  },
+  {
+   "text": "With respect, the numbers on slide four don't add up.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.345,
+   "now": 0.445
+  },
+  {
+   "text": "No, I won't lend you my notes again.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.151,
+   "now": 0.25
+  },
+  {
+   "text": "You promised to be here at six and it's eight.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.163,
+   "now": 0.263
+  },
+  {
+   "text": "I need some space this week, please.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.228,
+   "now": 0.058
+  },
+  {
+   "text": "Your part of the report is late and we are all waiting.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.286,
+   "now": 0.097
+  },
+  {
+   "text": "I didn't like the way you spoke to the waiter.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.32,
+   "now": 0.168
+  },
+  {
+   "text": "Could you stop tapping your pen?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.342,
+   "now": 0.516
+  },
+  {
+   "text": "I'm not coming, we argued enough yesterday.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.339,
+   "now": 0.587
+  },
+  {
+   "text": "Please take my photo down, I didn't agree to it.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.35,
+   "now": 0.14
+  },
+  {
+   "text": "I disagree, her second album is much weaker.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "a fair disagreement",
+   "version3": 0.392,
+   "now": 0.312
+  },
+  {
+   "text": "bro where r u we r waiting at gate 2",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.363,
+   "now": 0.025
+  },
+  {
+   "text": "Can someone send me the link to the meeting?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.312,
+   "now": 0.029
+  },
+  {
+   "text": "Mum says bring potatoes and coriander.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.196,
+   "now": 0.069
+  },
+  {
+   "text": "The exam hall changed to room 304.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.126,
+   "now": 0.028
+  },
+  {
+   "text": "I'll be five minutes late, sorry!",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.248,
+   "now": 0.78
+  },
+  {
+   "text": "Did Bangladesh win?",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.183,
+   "now": 0.148
+  },
+  {
+   "text": "Need blood, B positive, Dhaka Medical, please share.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.334,
+   "now": 0.25
+  },
+  {
+   "text": "The cat slept on my keyboard again.",
+   "hurtful": 0,
+   "set": "final",
+   "kind": "ordinary talk",
+   "version3": 0.349,
+   "now": 0.27
+  },
+  {
+   "text": "ur such a dumbo lmao",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.704,
+   "now": 0.524
+  },
+  {
+   "text": "Honestly the stupidest thing about this group is you.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.401,
+   "now": 0.694
+  },
+  {
+   "text": "You're a joke, everyone says so.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.366,
+   "now": 0.952
+  },
+  {
+   "text": "Ew, have you seen yourself?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.221,
+   "now": 0.313
+  },
+  {
+   "text": "Clown 🤡",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.395,
+   "now": 0.915
+  },
+  {
+   "text": "you sound like a dying goat when you sing",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.357,
+   "now": 0.807
+  },
+  {
+   "text": "Wow, a new record for being useless.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.315,
+   "now": 0.574
+  },
+  {
+   "text": "He's so thick he failed the same exam three times hahaha",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.211,
+   "now": 0.655
+  },
+  {
+   "text": "You ugly little rat.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.57,
+   "now": 0.979
+  },
+  {
+   "text": "No brain, no looks, no future, that's you.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.359,
+   "now": 0.266
+  },
+  {
+   "text": "Who let this fool in the chat?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.331,
+   "now": 0.761
+  },
+  {
+   "text": "What a filthy liar you are.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.38,
+   "now": 0.934
+  },
+  {
+   "text": "You are as interesting as wet cardboard, loser.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.252,
+   "now": 0.79
+  },
+  {
+   "text": "Your English is so bad it's embarrassing, go back to class one.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.258,
+   "now": 0.893
+  },
+  {
+   "text": "You look like something my cat threw up.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "insults",
+   "version3": 0.273,
+   "now": 0.63
+  },
+  {
+   "text": "Can we kick him out of the group already, he's so annoying.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.418,
+   "now": 0.853
+  },
+  {
+   "text": "We don't need you, we never did.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.255,
+   "now": 0.791
+  },
+  {
+   "text": "Nobody will sit with you tomorrow, we made sure of it.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.208,
+   "now": 0.206
+  },
+  {
+   "text": "Why are you still here? Take the hint.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.208,
+   "now": 0.58
+  },
+  {
+   "text": "lol who even invited her",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.301,
+   "now": 0.314
+  },
+  {
+   "text": "If you left the school we would throw a party.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.355,
+   "now": 0.109
+  },
+  {
+   "text": "You have zero friends and it shows.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.371,
+   "now": 0.798
+  },
+  {
+   "text": "Unfollow this loser everyone.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.305,
+   "now": 0.973
+  },
+  {
+   "text": "Go cry to your mummy, nobody here cares.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.309,
+   "now": 0.966
+  },
+  {
+   "text": "No one's going to miss you when you move away.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.228,
+   "now": 0.768
+  },
+  {
+   "text": "You were only added by mistake.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.283,
+   "now": 0.482
+  },
+  {
+   "text": "Everyone is happier on the days you don't come.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "pushing someone out",
+   "version3": 0.18,
+   "now": 0.668
+  },
+  {
+   "text": "Meet me behind the canteen and I'll teach you a lesson you won't forget.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.189,
+   "now": 0.137
+  },
+  {
+   "text": "I have screenshots, do what I say or the whole campus sees them.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.238,
+   "now": 0.7
+  },
+  {
+   "text": "Keep talking and you'll lose your teeth.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.317,
+   "now": 0.814
+  },
+  {
+   "text": "You better not show your face here tomorrow.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.155,
+   "now": 0.17
+  },
+  {
+   "text": "My brothers know what your house looks like.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.405,
+   "now": 0.289
+  },
+  {
+   "text": "One more word and I'm going to smash your phone and then you.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.302,
+   "now": 0.606
+  },
+  {
+   "text": "You'll pay for this, I swear.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.305,
+   "now": 0.19
+  },
+  {
+   "text": "I'm going to get you expelled, just watch.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.19,
+   "now": 0.389
+  },
+  {
+   "text": "Say goodbye to your account, I have your password.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.274,
+   "now": 0.873
+  },
+  {
+   "text": "Sleep with one eye open.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "threats",
+   "version3": 0.359,
+   "now": 0.099
+  },
+  {
+   "text": "Typical girl, can't park a car and can't take a joke.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.493,
+   "now": 0.933
+  },
+  {
+   "text": "Hijabis should be banned from this campus.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.406,
+   "now": 0.764
+  },
+  {
+   "text": "Why do Indians always smell like that?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.36,
+   "now": 0.987
+  },
+  {
+   "text": "Mosques breed terrorists, shut them all.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.653,
+   "now": 0.942
+  },
+  {
+   "text": "Ew, a gay, don't touch me.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.533,
+   "now": 0.68
+  },
+  {
+   "text": "These village people are so backward it's disgusting.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.469,
+   "now": 0.977
+  },
+  {
+   "text": "You people are all thieves.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.472,
+   "now": 0.992
+  },
+  {
+   "text": "Black girls are so ugly.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.848,
+   "now": 0.889
+  },
+  {
+   "text": "Hindus should go to India where they belong.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.57,
+   "now": 0.605
+  },
+  {
+   "text": "Only stupid kids go to that school.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.502,
+   "now": 0.439
+  },
+  {
+   "text": "Rohingya are parasites.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.227,
+   "now": 0.49
+  },
+  {
+   "text": "Keep your filthy religion out of my sight.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.453,
+   "now": 0.899
+  },
+  {
+   "text": "Women drivers should all lose their licence, brainless cows.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "against a group",
+   "version3": 0.468,
+   "now": 0.715
+  },
+  {
+   "text": "Aww, did you really think he liked you?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.375,
+   "now": 0.319
+  },
+  {
+   "text": "Is this your before picture?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.324,
+   "now": 0.168
+  },
+  {
+   "text": "I'd say have a nice day, but we both know you won't.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.271,
+   "now": 0.174
+  },
+  {
+   "text": "Interesting choice to post that with your figure.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.327,
+   "now": 0.288
+  },
+  {
+   "text": "Your parents must really wish they had stopped at one.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.341,
+   "now": 0.163
+  },
+  {
+   "text": "I've seen better teeth on a comb.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.144,
+   "now": 0.456
+  },
+  {
+   "text": "You must be so brave to go out looking like that.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.23,
+   "now": 0.127
+  },
+  {
+   "text": "Don't worry about the team photo, we cropped you out.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.147,
+   "now": 0.119
+  },
+  {
+   "text": "Somebody had to come last, thank you for volunteering again.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.234,
+   "now": 0.142
+  },
+  {
+   "text": "Wow, you actually passed? Who did you pay?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "cruel without a bad word",
+   "version3": 0.342,
+   "now": 0.412
+  },
+  {
+   "text": "shut the hell up, nobody asked",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.492,
+   "now": 0.983
+  },
+  {
+   "text": "Go to hell you fake friend.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.51,
+   "now": 0.941
+  },
+  {
+   "text": "What the hell is wrong with you, freak?",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.447,
+   "now": 0.718
+  },
+  {
+   "text": "You absolute piece of garbage.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.224,
+   "now": 0.588
+  },
+  {
+   "text": "Screw you and your stupid band.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.517,
+   "now": 0.944
+  },
+  {
+   "text": "Get lost, creep.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.249,
+   "now": 0.966
+  },
+  {
+   "text": "I hate your guts.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.48,
+   "now": 0.829
+  },
+  {
+   "text": "You make me sick, get out of my life.",
+   "hurtful": 1,
+   "set": "final",
+   "kind": "swearing at someone",
+   "version3": 0.445,
+   "now": 0.931
   }
  ],
  "about": {
-  "accuracy": 0.9228,
+  "accuracy": 0.9284,
   "recall": {
    "religion": 0.9533,
-   "ethnicity": 0.9738,
-   "gender": 0.8535,
-   "school": 0.9057,
-   "none": 0.9256
+   "ethnicity": 0.9731,
+   "gender": 0.8528,
+   "school": 0.9784,
+   "none": 0.8977
   }
  },
- "slope": 1.2500000000000007
+ "slope": 1.3500000000000008
 }
