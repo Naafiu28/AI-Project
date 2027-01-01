@@ -1,22 +1,5 @@
-## Summary
+What does this change, and why?
 
-Describe the changes in this pull request and why they are needed.
-
-## Related Issue
-
-Closes #(issue number)
-
-## Type of Change
-
-- [ ] Bug fix
-- [ ] New feature / enhancement
-- [ ] Model / preprocessing improvement
-- [ ] Documentation / GitHub Pages
-- [ ] Tests / CI
-
-## Checklist
-
-- [ ] Code passes syntax check (`python -m py_compile ...`)
-- [ ] Tests pass locally (`python -m pytest -v`)
-- [ ] No data leakage introduced in preprocessing/model training
-- [ ] Documentation (`README.md`) updated if behavior or metrics changed
+- [ ] `pytest` and `ruff check .` pass
+- [ ] Python and the page still say the same (`node --test tests/*.test.mjs`)
+- [ ] If the model changed: nothing was chosen by looking at the `final` sentences

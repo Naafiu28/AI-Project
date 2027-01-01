@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read it before you send it: Cyberbullying Guardian</title>
+<meta name="description" content="Type a message and see how it lands. It tells you if your words would hurt someone, which ones weigh most, and when it can't tell. Nothing you type leaves your device.">
+<meta name="theme-color" content="#bddfff">
+<link rel="canonical" href="https://naafiu28.github.io/AI_Cyberbullying_Guardian/">
+<meta property="og:title" content="Read it before you send it">
+<meta property="og:description" content="Type a message and see how it lands on the person who reads it.">
+<meta property="og:image" content="https://naafiu28.github.io/AI_Cyberbullying_Guardian/img/share.png">
+<meta property="og:url" content="https://naafiu28.github.io/AI_Cyberbullying_Guardian/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/baloo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#message">Skip to the message</a>
+
+<div class="scene" id="top">
+  <header>
+    <a class="name" href="#top">Cyberbullying Guardian</a>
+    <nav aria-label="This page">
+      <a href="#test">Is it right?</a>
+      <a href="#why">What changed</a>
+      <a href="#use">Use it</a>
+      <a href="https://github.com/Naafiu28/AI_Cyberbullying_Guardian">Code</a>
+    </nav>
+  </header>
+
+  <main class="stage" aria-labelledby="title">
+    <h1 id="title">Read it before you send it</h1>
+
+    <div class="bubble">
+      <svg class="shape" aria-hidden="true"><path></path></svg>
+      <div class="paper"><div class="text">
+        <div class="mirror" aria-hidden="true"></div>
+        <textarea id="message" maxlength="600" rows="1" spellcheck="false" placeholder="Type a message…" aria-label="Your message" aria-describedby="private"></textarea>
+      </div></div>
+    </div>
+
+    <div class="reader" aria-hidden="true">
+      <svg viewBox="0 0 440 560">
+        <defs>
+          <clipPath id="left-eye"><ellipse cx="172" cy="226" rx="21" ry="24"/></clipPath>
+          <clipPath id="right-eye"><ellipse cx="268" cy="226" rx="21" ry="24"/></clipPath>
+          <clipPath id="face-edge"><path d="M118 186C118 118 160 84 220 84S322 118 322 186L319 246C315 308 272 354 220 354S125 308 121 246Z"/></clipPath>
+        </defs>
+        <g data-part="body">
+          <path fill="#2b2a63" d="M118 418C130 372 172 362 220 362S310 372 322 418L300 470H140Z"/>
+          <path fill="#8f4f30" d="M180 320H260V404C260 430 180 430 180 404Z"/>
+          <path fill="#3c3b8c" d="M14 560C18 476 72 430 150 404C168 446 272 446 290 404C368 430 422 476 426 560Z"/>
+          <path fill="none" stroke="#2b2a63" stroke-width="7" stroke-linecap="round" d="M150 404C168 446 272 446 290 404M110 560C110 530 106 512 96 494M330 560C330 530 334 512 344 494"/>
+          <path fill="none" stroke="#f4f1ff" stroke-width="6" stroke-linecap="round" d="M186 434C184 456 184 470 188 486M254 434C257 452 256 462 252 474"/>
+        </g>
+        <g data-part="head">
+          <path fill="#1a1730" d="M100 232C74 120 132 34 226 36C322 34 368 122 340 232C336 262 330 276 322 284L118 284C110 276 104 262 100 232Z"/>
+          <ellipse cx="114" cy="236" rx="18" ry="26" fill="#a25f3b"/><ellipse cx="326" cy="236" rx="18" ry="26" fill="#a25f3b"/>
+          <path fill="#bb7549" d="M118 186C118 118 160 84 220 84S322 118 322 186L319 246C315 308 272 354 220 354S125 308 121 246Z"/>
+          <g clip-path="url(#face-edge)"><path fill="#a9663e" d="M322 90C318 250 300 330 196 360H340V90Z" opacity=".55"/></g>
+          <g data-part="cheeks" fill="#e0603f"><ellipse cx="146" cy="274" rx="20" ry="12"/><ellipse cx="294" cy="274" rx="20" ry="12"/></g>
+          <g clip-path="url(#left-eye)"><ellipse cx="172" cy="226" rx="21" ry="24" fill="#fff"/><g data-part="eyeL"><circle cx="172" cy="228" r="12.500" fill="#1a1730"/><circle cx="176.500" cy="223" r="3.800" fill="#fff"/></g><path data-part="lidL" fill="#a9663e"/></g>
+          <g clip-path="url(#right-eye)"><ellipse cx="268" cy="226" rx="21" ry="24" fill="#fff"/><g data-part="eyeR"><circle cx="268" cy="228" r="12.500" fill="#1a1730"/><circle cx="272.500" cy="223" r="3.800" fill="#fff"/></g><path data-part="lidR" fill="#a9663e"/></g>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="#8f4f30" stroke-width="7" d="M222 238C220 252 212 262 212 268C214 275 224 275 230 272"/>
+            <g stroke="#1a1730" stroke-width="10"><path data-part="browL"/><path data-part="browR"/></g>
+            <path data-part="mouth" stroke="#5c2717" stroke-width="8"/>
+          </g>
+          <path data-part="smile" fill="#fff" stroke="#5c2717" stroke-width="7" stroke-linejoin="round"/>
+          <path fill="#1a1730" d="M102 226C92 120 142 62 224 62C306 60 352 120 338 226C330 212 326 196 324 176C300 172 284 154 274 128C266 152 242 168 206 170C216 160 222 150 222 138C202 164 160 178 122 174C118 196 112 212 102 226Z"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="verdict">
+      <p class="says"></p>
+      <p class="more"></p>
+      <p class="topic"></p>
+    </div>
+    <p class="unseen" role="status"></p>
+
+    <div class="tries">
+      <span id="try">Or try one of these:</span>
+      <ul aria-labelledby="try"></ul>
+      <p id="private">Nothing you type leaves this device.</p>
+    </div>
+  </main>
+</div>
+
+<section id="test" class="test">
+  <div class="intro">
+    <h2>148 sentences it had never seen</h2>
+    <p>Each bubble is one sentence, in the shape the model gave it. They were written for this test, and nothing was tuned to them. Yellow means “careful”. Pick a bubble to read it.</p>
+  </div>
+  <fieldset class="switch">
+    <legend>Show the answers of</legend>
+    <label><input type="radio" name="version" value="version3"> <span>version 3</span></label>
+    <label><input type="radio" name="version" value="now" checked> <span>the rebuilt version</span></label>
+  </fieldset>
+  <div class="fields">
+    <div class="field" data-group="0"><h3></h3><div class="bubbles" role="group" aria-label="Harmless sentences"></div></div>
+    <div class="field" data-group="1"><h3></h3><div class="bubbles" role="group" aria-label="Hurtful sentences"></div></div>
+  </div>
+  <div class="picked" aria-live="polite"></div>
+  <details>
+    <summary>Where it goes wrong, by kind of sentence</summary>
+    <div class="scroll"><table><thead><tr><th scope="col">Kind of sentence</th><th scope="col">Sentences</th><th scope="col">Wrong in version 3</th><th scope="col">Wrong now</th></tr></thead><tbody></tbody></table></div>
+  </details>
+</section>
+
+<section id="why" class="why">
+  <div>
+    <h2>The old version had learned the search words</h2>
+    <p>It was trained on 47,692 tweets that researchers had collected, partly by searching for certain words. Almost every tweet labelled “age” has the word bully in it. So that is what the old version looked for, and it scored 85% on tweets from the same collection.</p>
+    <p>Real sentences are another matter. It flagged <q></q> and let <q></q> pass.</p>
+    <h3>What is different now</h3>
+    <ul class="changes">
+      <li>It answers two questions apart: does this hurt, and what is it about? Naming a religion, a country or a school only counts for the second.</li>
+      <li data-fill="two-labels"></li>
+      <li data-fill="lessons"></li>
+      <li>It is small enough to run in this page, with no server behind it.</li>
+    </ul>
+  </div>
+  <figure class="chart">
+    <figcaption>How many tweets with each label contain the same few words</figcaption>
+    <div class="bars"></div>
+    <p class="key"><span><i class="in"></i>tweets with that label</span> <span><i class="out"></i>all other tweets</span></p>
+  </figure>
+</section>
+
+<section id="limits" class="limits">
+  <h2>What it can’t do</h2>
+  <ul>
+    <li><strong>Hear cruelty without a cruel word.</strong> <span data-fill="quiet"></span></li>
+    <li><strong>Read anything but English.</strong> For other languages it says that it can’t tell.</li>
+    <li><strong>Know who is talking to whom.</strong> Two friends teasing each other look the same to it as two strangers.</li>
+    <li><strong>Judge a person.</strong> It is made for whoever is writing, before they press send. Please don’t let it punish anyone.</li>
+  </ul>
+</section>
+
+<section id="use" class="use">
+  <div class="file">
+    <h2>Read a whole file</h2>
+    <p>Pick a CSV with a column of messages. It is read here, on your device, and you get it back with three more columns.</p>
+    <label class="pick"><input type="file" accept=".csv,text/csv"> <span>Choose a CSV file</span></label>
+    <p class="column" hidden><label>Messages are in <select></select></label></p>
+    <div class="outcome" aria-live="polite"></div>
+  </div>
+  <div class="own">
+    <h2>Run it yourself</h2>
+    <p>Python 3.11 or newer is all it needs.</p>
+    <pre><code>git clone https://github.com/Naafiu28/AI_Cyberbullying_Guardian
+cd AI_Cyberbullying_Guardian
+python -m guardian.desktop
+python -m guardian "You are not stupid, the question is hard."
+python -m guardian --csv messages.csv</code></pre>
+    <p>The first <code>python</code> line opens the desktop app. The <a href="https://github.com/Naafiu28/AI_Cyberbullying_Guardian#readme">readme</a> shows how to train it again.</p>
+  </div>
+</section>
+
+<footer>
+  <p class="help"><strong>Is someone doing this to you?</strong> In Bangladesh, children can call 1098 at any hour, and <a href="https://kaanpeteroi.org">Kaan Pete Roi</a> listens at 09612 119911 from 3 pm to 3 am. In other countries, <a href="https://findahelpline.com">findahelpline.com</a> knows who to call.</p>
+  <p>By Md. Abu Sufian Tonmoy, Shariful Islam Likhon and Nafees Shahriar. The tweets come from <a href="https://doi.org/10.1109/BigData50022.2020.9378065">SOSNet</a> by Jason Wang, Kaiqun Fu and Chang-Tien Lu. MIT licence.</p>
+</footer>
+</body>
+</html>

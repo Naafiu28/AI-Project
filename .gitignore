@@ -1,26 +1,12 @@
-# Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-dist/
-*.egg-info/
-.venv/
-venv/
-env/
-
-# Testing & linting
+*.pyc
 .pytest_cache/
-.coverage
-htmlcov/
-
-# OS / Editor
+.ruff_cache/
+.venv/
+site/
+pictures/
+read.csv
+*-read.csv
 .DS_Store
-Thumbs.db
-desktop.ini
-.vscode/
 .idea/
-*.swp
-*.tmp
+.vscode/

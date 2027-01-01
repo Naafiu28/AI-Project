@@ -1,44 +1,83 @@
-name: CI
+name: Tests
 
 on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
 
 permissions:
   contents: read
 
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  reader:
+    name: Python ${{ matrix.python }} on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.12", "3.13"]
-
+        include:
+          - { os: ubuntu-latest, python: '3.11' }
+          - { os: ubuntu-latest, python: '3.14' }
+          - { os: windows-latest, python: '3.13' }
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: ${{ matrix.python-version }}
-          cache: "pip"
+          python-version: ${{ matrix.python }}
+      - run: pip install --quiet pytest ruff
+      - run: ruff check .
+      - run: pytest
 
-      - name: Install dependencies
+  page:
+    name: The page
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: The page reads like Python does
+        run: node --test --test-reporter=spec tests/same.test.mjs
+      - run: pip install --quiet playwright && python -m playwright install --with-deps chromium > /dev/null
+      - name: In a real browser
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          sh tools/site.sh
+          python -m http.server 8000 -d site > /dev/null 2>&1 &
+          sleep 1
+          python tests/browser.py http://localhost:8000
 
-      - name: Check Python syntax
-        run: python -m py_compile cyberbullying_detection.py cli.py train.py src/preprocessing.py src/model.py tests/test_pipeline.py
+  desktop:
+    name: The desktop app
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -qq python3-tk xvfb imagemagick > /dev/null
+      - run: PYTHONPATH=. xvfb-run -s "-screen 0 920x680x24" /usr/bin/python3 tests/window.py pictures
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-app
+          path: pictures
 
-      - name: Run automated tests
-        run: python -m pytest -v
-
-      - name: Smoke-test CLI prediction
-        run: |
-          python cli.py --json "Have a wonderful and respectful day!"
-          python cli.py --json "You are a stupid ugly loser!"
+  training:
+    name: Training gives the same model
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install --quiet -r requirements-train.txt pytest
+      - run: python -m guardian.train
+      - name: Nobody's verdict changes
+        run: pytest tests/test_guardian.py

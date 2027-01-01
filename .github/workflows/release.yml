@@ -1,0 +1,28 @@
+name: Release
+
+# Publishes a small zip with the reader, the desktop app and the model, without the tweets.
+# To release: Actions > Release > Run workflow. The version comes from pyproject.toml.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the zip and try it
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)
+          name=cyberbullying-guardian-$version
+          echo "version=$version" >> "$GITHUB_ENV"
+          mkdir -p "out/$name"
+          cp -r guardian model README.md LICENSE "out/$name/"
+          cd out && zip -qr "$name.zip" "$name"
+          cd "$name" && python3 -m guardian "Nobody wants you here." | grep "This would hurt"
+      - run: |
+          gh release create "v$version" "out/cyberbullying-guardian-$version.zip" --target "$GITHUB_SHA" --title "Cyberbullying Guardian $version" --notes "Two questions instead of one: does it hurt, and what is it about? On 148 new sentences it misses 24 of the 68 hurtful ones. Version 3 missed 59. Unzip it and run \`python -m guardian.desktop\`. Python 3.11 or newer is all it needs."
+        env:
+          GH_TOKEN: ${{ github.token }}

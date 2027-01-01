@@ -1,0 +1,27 @@
+[project]
+name = "cyberbullying-guardian"
+version = "4.0.0"
+description = "Reads a message before it is sent and says if it would hurt"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.optional-dependencies]
+train = ["numpy>=2", "scipy>=1.14", "scikit-learn>=1.5"]
+test = ["pytest>=8", "ruff>=0.9"]
+
+[tool.ruff]
+line-length = 190
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "E731", "RUF012", "RUF100", "SIM905"]
+
+[tool.ruff.lint.per-file-ignores]
+"guardian/lessons.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
