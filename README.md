@@ -1,152 +1,90 @@
-<div align="center">
+# Cyberbullying Guardian
 
-# AI Cyberbullying Guardian
+Type a message and see how it lands on the person who reads it. The Guardian says if your words would hurt, which ones weigh most, and when it can't tell.
 
-**Binary & 6-Class Cyberbullying Detection System (v3.0.0)**
+**[Open the live page](https://naafiu28.github.io/AI_Cyberbullying_Guardian/)**. Everything runs on your own device, and nothing you type is sent anywhere.
 
-[![CI](https://github.com/Naafiu28/AI-Project/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Naafiu28/AI-Project/actions/workflows/ci.yml)
-[![GitHub Pages](https://github.com/Naafiu28/AI-Project/actions/workflows/pages.yml/badge.svg?branch=main)](https://naafiu28.github.io/AI-Project/)
-[![Release](assets/badges/release.svg)](https://github.com/Naafiu28/AI-Project/releases/latest)
-[![License: MIT](assets/badges/license.svg)](LICENSE)
-[![Python](assets/badges/python.svg)](https://www.python.org/)
-[![Binary Accuracy](assets/badges/binary-accuracy.svg)](models/metrics.json)
-[![6-Class Accuracy](assets/badges/multiclass-accuracy.svg)](models/metrics.json)
+![The same page twice: a kind message in a round speech bubble with a smiling reader, and a cruel one in a spiky bubble with a hurt reader](docs/page.webp)
 
-**[Live Project Hub](https://naafiu28.github.io/AI-Project/)** • **[Release v3.0.0](https://github.com/Naafiu28/AI-Project/releases/tag/v3.0.0)** • **[Contributing](CONTRIBUTING.md)** • **[Security Policy](SECURITY.md)** • **[Code of Conduct](CODE_OF_CONDUCT.md)** • **[Cite](CITATION.cff)**
+It is meant for whoever is writing, before they press send. Please don't use it to punish people.
 
-</div>
+## How often is it right?
 
-An NLP and machine learning system that detects cyberbullying in text, classifies it across 6 cyberbullying categories, provides calibrated ensemble confidence scores, and ships with a modern desktop GUI, command-line interface, batch CSV analyzer, evaluation dashboard, and automated tests.
+The numbers come from 148 sentences that were written for this test. Nothing was tuned to them. [`data/checks.csv`](data/checks.csv) has all of them, and [the page](https://naafiu28.github.io/AI_Cyberbullying_Guardian/#test) shows what it said about each one.
 
-![Model Evaluation Dashboard](models/model_evaluation.png)
+| | Version 3 | Version 4 |
+| --- | ---: | ---: |
+| Hurtful sentences it missed, of 68 | 59 | 24 |
+| Harmless sentences it flagged, of 80 | 5 | 13 |
+| Picks the hurtful one out of a pair (AUC, 0.5 is a coin) | 0.57 | 0.82 |
 
-## Team Members
+Version 3 scored 85% on tweets from its own collection, and still let “I'm going to break your face” pass. [docs/METHOD.md](docs/METHOD.md) explains what happened and how version 4 was built.
 
-- **Md. Abu Sufian Tonmoy** (`011221191`)
-- **Shariful Islam Likhon** (`0112230271`)
-- **Nafees Shahriar** (`0112230432`)
+What it still can't do:
 
----
+- **Hear cruelty without a cruel word.** It missed all ten sentences of that kind.
+- **Read anything but English.** For other languages it answers that it can't tell.
+- **Know who is talking to whom.** Two friends teasing each other look the same to it as two strangers.
 
-## Features
+## Run it
 
-- **Binary Detection (Safe vs. Cyberbullying):** Balanced, leak-free soft-voting ensemble of Calibrated Linear SVM, Logistic Regression, Random Forest, and Multinomial Naive Bayes.
-- **6-Class Category Classification:** Predicts probabilities across `not_cyberbullying`, `age`, `ethnicity`, `gender`, `religion`, and `other_cyberbullying`.
-- **Calibrated Confidence & Severity:** Real probability scores from soft voting (replacing hardcoded values) plus severity rating (`None`, `Low`, `Medium`, `High`).
-- **Desktop GUI (`cyberbullying_detection.py`):** Instant loading of cached models, thread-safe UI animations, per-model vote breakdown, category probability bars, session history viewer, batch CSV processing, and model evaluation viewer.
-- **CLI Tool (`cli.py`):** Single-message analysis, JSON output, interactive mode, and batch CSV analysis.
-- **Reproducible Training (`train.py`):** Builds end-to-end leak-free scikit-learn pipelines, runs 5-fold stratified cross-validation, saves compressed models (`models/*.joblib`), metrics (`models/metrics.json`), and evaluation charts (`models/model_evaluation.png`).
-
----
-
-## Evaluation Results (Leak-Free Held-Out Test Set)
-
-Dataset: `cyberbullying_tweets.csv` (**46,017** unique tweets after deduplication across 6 classes).
-
-### Binary Classification (Balanced: 12,699 train / 3,175 test)
-
-| Model | Test Accuracy |
-| --- | ---: |
-| Linear SVM (Calibrated) | 84.60% |
-| Logistic Regression | 84.76% |
-| Random Forest | 83.75% |
-| Multinomial Naive Bayes | 81.10% |
-| **Soft-Voting Ensemble** | **84.98%** (F1: 84.92%) |
-| **5-Fold Stratified CV** | **84.39% (±0.82%)** |
-
-### Multi-Class Classification (6 Classes: 36,813 train / 9,204 test)
-
-| Model | Test Accuracy |
-| --- | ---: |
-| Linear SVM (Calibrated) | 84.62% |
-| Logistic Regression | 84.64% |
-| Random Forest | 81.05% |
-| Multinomial Naive Bayes | 79.73% |
-| **Soft-Voting Ensemble** | **84.84%** (F1: 84.96%) |
-
----
-
-## Project Structure
-
-```text
-AI-Project/
-├── cyberbullying_detection.py   # Desktop GUI application (v3.0)
-├── cli.py                       # Command-line interface & batch CSV tool
-├── train.py                     # Model training, CV evaluation, and chart generator
-├── src/
-│   ├── __init__.py
-│   ├── preprocessing.py         # Text cleaning, safe NLTK setup, feature transformers
-│   └── model.py                 # Leak-free Pipelines, ensemble training & predictor
-├── models/
-│   ├── binary_model.joblib      # Trained binary soft-voting pipeline (2.44 MB)
-│   ├── multiclass_model.joblib  # Trained 6-class soft-voting pipeline (7.50 MB)
-│   ├── metrics.json             # Evaluation metrics and confusion matrices
-│   └── model_evaluation.png     # 2x2 evaluation dashboard
-├── tests/
-│   └── test_pipeline.py         # Unit and integration test suite
-├── cyberbullying_tweets.csv     # Source dataset (47,692 raw rows)
-├── Cyberbullying_system.pptx    # Project presentation
-├── requirements.txt             # Python dependencies
-└── .gitignore
-```
-
----
-
-## Setup & Usage
-
-### 1. Install Dependencies
+You need Python 3.11 or newer. There is nothing to install.
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/Naafiu28/AI_Cyberbullying_Guardian
+cd AI_Cyberbullying_Guardian
+python -m guardian.desktop
 ```
 
-### 2. Run the Desktop GUI
+That opens the desktop app. On Ubuntu and Debian it also needs `sudo apt install python3-tk`.
+
+![The desktop app](docs/desktop.webp)
+
+There is a command line too:
 
 ```bash
-python cyberbullying_detection.py
+python -m guardian "Nobody wants you here."
+python -m guardian --json "You are not stupid, the question is hard."
+python -m guardian --csv messages.csv --column text --out read.csv
 ```
 
-Models load immediately from `models/`. If the `models/` artifacts are deleted, the GUI automatically trains them on first launch.
+And you can use it in your own program:
 
-### 3. Run the CLI
+```python
+from guardian import Guardian
 
-```bash
-# Single message
-python cli.py "Have a great day!"
-
-# JSON output
-python cli.py --json "You are dumb and worthless"
-
-# Interactive mode
-python cli.py --interactive
-
-# Batch CSV analysis
-python cli.py --csv cyberbullying_tweets.csv --column tweet_text --output results.csv
+reading = Guardian().read("My friend is Muslim and we play football every Friday.")
+reading.verdict   # "fine", "careful", "hurtful" or "unsure"
+reading.hurtful   # 0 to 1
+reading.about     # "religion", "ethnicity", "gender", "school" or None
+reading.words     # every word, and how much it pushed
 ```
 
-### 4. Retrain Models & Regenerate Charts
+If a message sounds like the writer is in danger, `reading.distress` is true. The page and the apps then show who to call, and no score.
 
-```bash
-python train.py --cv-folds 5 --seed 42
-```
+## What is where
 
-### 5. Run Tests
+| | |
+| --- | --- |
+| [`guardian/`](guardian) | The reader, the command line, the desktop app and the training |
+| [`web/`](web) | The page. `js/text.js` and `js/model.js` do the same as the Python files of that name |
+| [`model/`](model) | The trained model, 450 KB, and the report with every number shown here |
+| [`data/`](data) | The tweets, the 303 check sentences, and what version 3 said about them |
+| [`tests/`](tests) | Tests for the reader, the page and the desktop app |
+| [`docs/`](docs) | How it was built, and the slides about the first version |
 
-```bash
-python -m pytest -v
-```
+To train it again: `pip install -r requirements-train.txt`, then `python -m guardian.train`. It takes about two minutes.
 
----
+To run the tests: `pip install pytest`, then `pytest`. The [workflow](.github/workflows/ci.yml) also trains the model again, compares Python with the page on 719 messages, and clicks through the page and the desktop app.
 
-## Bugs Fixed in v3.0
+## Team
 
-1. **Hardcoded broken CSV path:** Replaced the author-specific `D:\...\cyberbullying_tweets.csv` path with portable relative path resolution (`pathlib.Path`).
-2. **Data leakage & sampling with replacement:** Split data before fitting `TfidfVectorizer` and `MinMaxScaler`, deduplicated tweets before splitting, and balanced binary classes strictly without replacement stratified by subtype.
-3. **Hardcoded 80% confidence score:** Switched from hard-voting `VotingClassifier` (which lacked `predict_proba`) to calibrated soft voting (`CalibratedClassifierCV` on `LinearSVC` + LR + RF + NB) for real probability scores.
-4. **Thread-safety crashes in Tkinter:** Removed worker-thread calls to `widget.config()` and `root.update()`; all UI updates now dispatch safely via `root.after()`.
-5. **Broken placeholder & character counter:** Replaced fragile string matching with an explicit state flag so placeholder text is never analyzed or counted as user input.
-6. **Redundant retraining on every launch:** Saved compressed pipelines to `models/*.joblib` so the app launches in under a second instead of retraining from scratch on every run.
-7. **Feature & preprocessing bugs:** Preserved hashtag text (`#ugly` → `ugly`), removed duplicate `char_count` feature, added mention/hashtag/URL/elongation features, and switched offensive-word matching to word-boundary regex (`\b...\b`) to prevent false positives like `father` matching `fat` or `studied` matching `die`.
-8. **GUI layout & responsiveness:** Added a scrollable main view, proper input borders, `Ctrl+Enter` shortcut, session history dialog, batch CSV export, and model evaluation viewer.
-9. **Removed unused dependencies & imports:** Cleaned unused `TextBlob`, `GridSearchCV`, `Pipeline`, `LabelEncoder`, and unused NLTK `punkt` download.
-10. **scikit-learn 1.10 compatibility:** Handled `LogisticRegression` `C` → `alpha` deprecation cleanly with zero warnings.
+- Md. Abu Sufian Tonmoy (011221191)
+- Shariful Islam Likhon (0112230271)
+- Nafees Shahriar (0112230432)
+
+## Credits
+
+The tweets are from J. Wang, K. Fu and C.-T. Lu, [SOSNet: A Graph Convolutional Network Approach to Fine-Grained Cyberbullying Detection](https://doi.org/10.1109/BigData50022.2020.9378065), IEEE Big Data 2020 ([the dataset](https://doi.org/10.21227/kn1c-zx22)). They contain slurs and threats. The typefaces are [Baloo Da 2](https://github.com/EkType/Baloo2) and [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), both under the SIL Open Font License. The code has the [MIT licence](LICENSE).
+
+If someone is doing this to you: in Bangladesh, children can call 1098 at any hour, and [Kaan Pete Roi](https://kaanpeteroi.org) listens at 09612 119911 from 3 pm to 3 am. In other countries, [findahelpline.com](https://findahelpline.com) knows who to call.

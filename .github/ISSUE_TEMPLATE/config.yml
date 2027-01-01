@@ -1,8 +1,5 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
-  - name: Project Hub & Documentation
-    url: https://naafiu28.github.io/AI-Project/
-    about: View metrics, architecture, and setup instructions.
-  - name: Security Vulnerability Report
-    url: https://github.com/Naafiu28/AI-Project/security/policy
-    about: Please follow our Security Policy instead of opening a public issue.
+  - name: Someone is doing this to you?
+    url: https://findahelpline.com
+    about: Find someone to talk to, in your country and for free. In Bangladesh, children can call 1098 at any hour.

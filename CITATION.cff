@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-title: "AI Cyberbullying Guardian"
-message: "If you use this software in your research or project, please cite it using the metadata below."
+title: "Cyberbullying Guardian"
+message: "If you use this software, please cite it, and the SOSNet dataset it learned from."
 type: software
 authors:
   - given-names: "Md. Abu Sufian"
@@ -9,15 +9,21 @@ authors:
     family-names: "Likhon"
   - given-names: "Nafees"
     family-names: "Shahriar"
-repository-code: "https://github.com/Naafiu28/AI-Project"
-url: "https://naafiu28.github.io/AI-Project/"
+repository-code: "https://github.com/Naafiu28/AI_Cyberbullying_Guardian"
+url: "https://naafiu28.github.io/AI_Cyberbullying_Guardian/"
 license: MIT
-version: "3.0.0"
-date-released: "2026-12-27"
-keywords:
-  - cyberbullying-detection
-  - natural-language-processing
-  - machine-learning
-  - sentiment-analysis
-  - ensemble-learning
-  - scikit-learn
+version: "4.0.0"
+date-released: "2027-01-01"
+keywords: [cyberbullying, natural language processing, machine learning, logistic regression, online safety]
+references:
+  - type: conference-paper
+    title: "SOSNet: A Graph Convolutional Network Approach to Fine-Grained Cyberbullying Detection"
+    authors:
+      - given-names: "Jason"
+        family-names: "Wang"
+      - given-names: "Kaiqun"
+        family-names: "Fu"
+      - given-names: "Chang-Tien"
+        family-names: "Lu"
+    year: 2020
+    doi: "10.1109/BigData50022.2020.9378065"

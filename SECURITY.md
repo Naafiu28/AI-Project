@@ -1,31 +1,11 @@
-# Security Policy
+# Security
 
-## Supported Versions
+Please don't open a public issue for a security problem. Use **Security > Advisories > Report a vulnerability** in this repository, or write to `naafiu28@gmail.com` with `[SECURITY]` in the subject.
 
-Only the latest release line receives bug and security fixes.
+What is good to know:
 
-| Version | Supported |
-| ------- | --------- |
-| 3.0.x   | Yes       |
-| < 3.0   | No        |
+- Messages are read on your own device, in the page as well as in the apps. Nothing is sent or stored. The page loads no scripts from other sites.
+- The model is plain numbers in `model/*.bin` and a JSON file. Version 3 used `.joblib` files, which can run code when they are opened. They are gone.
+- The reader can be fooled by someone who tries. Don't rely on it to keep anyone safe.
 
-## Reporting a Vulnerability
-
-Please **do not** open a public issue for security vulnerabilities.
-
-Instead, report vulnerabilities responsibly through one of the following channels:
-
-1. **GitHub Private Vulnerability Reporting:** Use the **Security → Advisories → Report a vulnerability** button on this repository (if enabled).
-2. **Email:** Contact the maintainer at `naafiu28@gmail.com` with `[SECURITY]` in the subject line.
-
-Please include:
-- A clear description of the issue and potential impact
-- Steps to reproduce or a minimal proof of concept
-- Affected file(s), version, and Python environment details
-
-You can expect an initial acknowledgement within **72 hours** and a status update once the issue has been triaged.
-
-## Security Notes
-
-- **Model Loading:** Pre-trained `.joblib` pipelines use Python serialization (`pickle`). Only load model files from trusted sources (such as official GitHub Releases for this repository).
-- **Local Privacy:** Text entered in the desktop GUI (`cyberbullying_detection.py`) or CLI (`cli.py`) is processed locally and never sent to external servers.
+Only the newest version gets fixes.

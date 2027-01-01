@@ -1,0 +1,24 @@
+name: It got a sentence wrong
+description: It flagged something harmless, or let something hurtful pass
+labels: ["wrong answer"]
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out names and anything private.
+  - type: textarea
+    id: sentence
+    attributes:
+      label: The sentence
+    validations:
+      required: true
+  - type: input
+    id: said
+    attributes:
+      label: What it said
+      placeholder: "This would hurt, 89%"
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: What it should have said, and why
