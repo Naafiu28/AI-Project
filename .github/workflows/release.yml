@@ -1,8 +1,11 @@
 name: Release
 
 # Publishes a small zip with the reader, the desktop app and the model, without the tweets.
-# To release: Actions > Release > Run workflow. The version comes from pyproject.toml.
+# A new version in pyproject.toml is released as soon as it reaches main. Releases that exist are left alone.
 on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/release.yml", "pyproject.toml"]
   workflow_dispatch:
 
 permissions:
@@ -23,6 +26,7 @@ jobs:
           cd out && zip -qr "$name.zip" "$name"
           cd "$name" && python3 -m guardian "Nobody wants you here." | grep "This would hurt"
       - run: |
+          if gh release view "v$version" > /dev/null 2>&1; then echo "v$version is out already"; exit 0; fi
           gh release create "v$version" "out/cyberbullying-guardian-$version.zip" --target "$GITHUB_SHA" --title "Cyberbullying Guardian $version" --notes "Two questions instead of one: does it hurt, and what is it about? On 148 new sentences it misses 24 of the 68 hurtful ones. Version 3 missed 59. Unzip it and run \`python -m guardian.desktop\`. Python 3.11 or newer is all it needs."
         env:
           GH_TOKEN: ${{ github.token }}
