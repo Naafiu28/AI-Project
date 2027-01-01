@@ -67,12 +67,9 @@ def outline(x: float, y: float, w: float, h: float, heat: float) -> list[float]:
         lean = 0.5 + (chance(spike, 2) - 0.5) * 0.3
         up = along / lean if along < lean else (1 - along) / (1 - lean)
         px, py, nx, ny = edge(s)
-        out = 40 * heat * (0.5 + 0.75 * chance(spike, 1)) * up ** (1.3 + heat * 0.5)
-        px, py = px + nx * out, py + ny * out
-        away = abs(s - tail) / 34
-        if away < 1:
-            pull = (1 - away) ** 1.25
-            px, py = px + (w * 0.21 - tx) * pull, py + (h + 52 + 12 * heat - ty) * pull
+        pull = max(0.0, 1 - abs(s - tail) / 34) ** 1.25
+        out = 40 * heat * (0.5 + 0.75 * chance(spike, 1)) * up ** (1.3 + heat * 0.5) * (1 - pull)
+        px, py = px + nx * out + (w * 0.21 - tx) * pull, py + ny * out + (h + 54 + 10 * heat - ty) * pull
         points += [x + px, y + py]
     return points
 
