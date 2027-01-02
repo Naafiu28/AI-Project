@@ -10,7 +10,7 @@ It is meant for whoever is writing, before they press send. Please don't use it 
 
 ## How often is it right?
 
-[`data/checks.csv`](data/checks.csv) holds 303 sentences written by hand for this test, split in two before any of them was looked at:
+[`data/checks.csv`](data/checks.csv) holds 303 sentences written for this test, split in two before any of them was looked at:
 
 - **155 practice sentences**, which were read while version 4 was being built.
 - **148 final sentences**, which were not. These are the headline numbers.
@@ -23,7 +23,7 @@ It is meant for whoever is writing, before they press send. Please don't use it 
 | Harmless sentences it flagged, of 80 | 5 | 13 |
 | Picks the hurtful one out of a pair (AUC, 0.5 is a coin) | 0.57 | 0.82 |
 
-The gap between the two sets is worth printing rather than hiding. On the 155 practice sentences, which were read during development, version 4 reaches an AUC of **0.92**; on the 148 it had never seen, **0.82**. That drop is what being tuned to a test set costs, and it is the reason the second set exists. Both are in [`model/report.json`](model/report.json), under `on_practice_checks` and `on_final_checks`.
+On the 155 practice sentences, which were read during development, version 4 reaches an AUC of **0.92**; on the 148 it had never seen, **0.82**. The practice set looks better because it was read during development, which is why the second set exists. Both are in [`model/report.json`](model/report.json), under `on_practice_checks` and `on_final_checks`.
 
 Version 3 scored 85% on tweets from its own collection, and still let “I'm going to break your face” pass. [docs/METHOD.md](docs/METHOD.md) explains what happened and how version 4 was built.
 
