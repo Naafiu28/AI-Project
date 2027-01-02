@@ -10,13 +10,20 @@ It is meant for whoever is writing, before they press send. Please don't use it 
 
 ## How often is it right?
 
-The numbers come from 148 sentences that were written for this test. Nothing was tuned to them. [`data/checks.csv`](data/checks.csv) has all of them, and [the page](https://naafiu28.github.io/AI_Cyberbullying_Guardian/#test) shows what it said about each one.
+[`data/checks.csv`](data/checks.csv) holds 303 sentences written by hand for this test, split in two before any of them was looked at:
 
-| | Version 3 | Version 4 |
+- **155 practice sentences**, which were read while version 4 was being built.
+- **148 final sentences**, which were not. These are the headline numbers.
+
+[The page](https://naafiu28.github.io/AI_Cyberbullying_Guardian/#test) shows what it said about each of the 148.
+
+| On the 148 it had never seen | Version 3 | Version 4 |
 | --- | ---: | ---: |
 | Hurtful sentences it missed, of 68 | 59 | 24 |
 | Harmless sentences it flagged, of 80 | 5 | 13 |
 | Picks the hurtful one out of a pair (AUC, 0.5 is a coin) | 0.57 | 0.82 |
+
+The gap between the two sets is worth printing rather than hiding. On the 155 practice sentences, which were read during development, version 4 reaches an AUC of **0.92**; on the 148 it had never seen, **0.82**. That drop is what being tuned to a test set costs, and it is the reason the second set exists. Both are in [`model/report.json`](model/report.json), under `on_practice_checks` and `on_final_checks`.
 
 Version 3 scored 85% on tweets from its own collection, and still let “I'm going to break your face” pass. [docs/METHOD.md](docs/METHOD.md) explains what happened and how version 4 was built.
 
@@ -69,7 +76,7 @@ If a message sounds like the writer is in danger, `reading.distress` is true. Th
 | [`guardian/`](guardian) | The reader, the command line, the desktop app and the training |
 | [`web/`](web) | The page. `js/text.js` and `js/model.js` do the same as the Python files of that name |
 | [`model/`](model) | The trained model, 450 KB, and the report with every number shown here |
-| [`data/`](data) | The tweets, the 303 check sentences, and what version 3 said about them |
+| [`data/`](data) | The tweets, the 303 check sentences (155 practice, 148 held back), and what version 3 said about them |
 | [`tests/`](tests) | Tests for the reader, the page and the desktop app |
 | [`docs/`](docs) | How it was built, and the slides about the first version |
 

@@ -164,3 +164,36 @@ def test_the_bubble_grows_spikes():
     assert min(hurt[1::2]) < -25
     assert max(calm[1::2]) == pytest.approx(232, abs=8)  # the tail
     assert (air(0), air(1), air(0, True)) == ("#bddfff", "#ff6042", "#dddaec")
+
+
+def test_the_readme_quotes_the_measured_numbers():
+    """Every figure in the README's results table has to come from the report.
+
+    A number typed into a README by hand goes stale the first time the model is
+    trained again, and nobody notices. These are read back from the report so
+    that cannot happen quietly.
+    """
+    import json
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    report = json.loads((root / "model" / "report.json").read_text(encoding="utf-8"))
+    readme = (root / "README.md").read_text(encoding="utf-8")
+
+    final = report["on_final_checks"]
+    hurtful, harmless = final["hurtful"], final["harmless"]
+    expected = {
+        f"| Hurtful sentences it missed, of {hurtful} "
+        f"| {round(final['version3']['hurtful_missed'] * hurtful)} "
+        f"| {round(final['now']['hurtful_missed'] * hurtful)} |",
+        f"| Harmless sentences it flagged, of {harmless} "
+        f"| {round(final['version3']['harmless_flagged'] * harmless)} "
+        f"| {round(final['now']['harmless_flagged'] * harmless)} |",
+        f"| Picks the hurtful one out of a pair (AUC, 0.5 is a coin) "
+        f"| {final['version3']['auc']:.2f} | {final['now']['auc']:.2f} |",
+    }
+    for row in expected:
+        assert row in readme, f"the README no longer matches the report:\n  expected {row}"
+
+    practice_auc = f"**{report['on_practice_checks']['now']['auc']:.2f}**"
+    assert practice_auc in readme, f"the practice-set AUC in the README is not {practice_auc}"
